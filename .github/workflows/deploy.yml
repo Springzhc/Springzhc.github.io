@@ -2,7 +2,7 @@ name: Hexo Build and Deploy
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, source ]
   workflow_dispatch:
 
 permissions:
