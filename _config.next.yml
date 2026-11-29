@@ -1,0 +1,143 @@
+override: false
+reminder: false
+favicon:
+  safari_pinned_tab: /uploads/logo.png
+  apple_touch_icon: /uploads/logo.png
+  small: /uploads/logo.png
+  medium: /uploads/logo.png
+subtitle: /厚积薄发/众志成城/
+vendors:
+  _internal: lib
+  jquery: null
+  fontawesome: null
+footer:
+  since: 2019
+  icon:
+    name: registered
+    animated: false
+    color: '#808080'
+  powered:
+    enable: false
+    version: false
+  theme:
+    enable: false
+    version: false
+  beian:
+    enable: true
+    icp: null
+cheers: false
+creative_commons:
+  license: by-nc-sa
+  post: true
+  language: deed.zh
+  sidebar: true
+disable_baidu_transformation: true
+seo: true
+exturl: true
+index_with_subtitle: true
+google_site_verification: null
+baidu_push: true
+menu:
+  home: / || home
+  archives: /archives/ || archive
+  tags: /tags/ || tags
+  categories: /categories/ || th
+  about: /about/ || user
+menu_settings:
+  badges: true
+social:
+  GitHub: https://github.com/Springzhc || github
+  E-Mail: mailto:springzhc@icloud.com || envelope
+avatar:
+  url: /uploads/logo.png
+  rounded: true
+back2top:
+  scrollpercent: true
+auto_excerpt:
+  enable: false
+  length: 150
+codeblock:
+  highlight_theme: night
+  copy_button:
+    enable: true
+    show_result: true
+tag_icon: true
+pace:
+  enable: true
+  theme: flash
+mobile_layout_economy: true
+custom_logo: /uploads/avatar.png
+tagcloud:
+  enable: true
+  start: '#3366CC'
+  end: '#FF0066'
+font:
+  host: //fonts.lug.ustc.edu.cn
+baidu_analytics: null
+busuanzi_count:
+  enable: true
+canvas_ribbon:
+  enable: true
+symbols_count_time:
+  separated_meta: true
+  item_text_post: true
+  item_text_total: false
+  awl: 4
+  wpm: 275
+  suffix: mins.
+github_banner:
+  enable: false
+  permalink: https://github.com/Springzhc
+  title: My GitHub
+algolia_search:
+  enable: false
+  hits:
+    per_page: 10
+  labels:
+    input_placeholder: Search for Posts
+    hits_empty: 'We didn''t find any results for the search: ${query}'
+    hits_stats: ${hits} results found in ${time} ms
+local_search:
+  enable: true
+  trigger: auto
+  top_n_per_article: 1
+  unescape: false
+  preload: false
+swiftype_key: null
+index_generator:
+  path: ''
+  per_page: 5
+  order_by: -date
+excerpt_description: true
+read_more_btn: true
+scheme: Gemini
+sidebar:
+  position: left
+  display: post
+  padding: 18
+  offset: 12
+  onmobile: false
+site_state: true
+social_icons:
+  enable: true
+  icons_only: false
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 6
+post_meta:
+  item_text: true
+  created_at: true
+  updated_at:
+    enable: true
+    another_day: true
+  categories: true
+text_align:
+  desktop: justify
+  mobile: justify
+canonical: true
+motion:
+  enable: true
+  async: false

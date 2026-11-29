@@ -1,9 +1,18 @@
-.DS_Store
-Thumbs.db
-db.json
-*.log
-*.swp
 node_modules/
 public/
-.deploy*/
-/_config.yml
+db.json
+*.log
+._*
+Thumbs.db
+.DS_Store
+.deploy_git/
+.cache/
+# 本地脱敏配置与真实配置(真实 _config.yml 含 admin 段, 不入库)
+# _config.site.yml 必须入库(Actions 用它还原 _config.yml), 切勿忽略
+_config.yml
+# hexo-admin-panel 私有状态(凭据哈希/回收站/任务日志)
+.hexo-admin/
+_admin-config.yml
+# 部署日志
+.publish.log
+.swp
