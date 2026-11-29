@@ -1,0 +1,52 @@
+name: Hexo Build and Deploy
+
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hexo-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    name: Build and deploy to gh-pages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '16'
+          registry-url: https://registry.npmmirror.com
+
+      - name: Prepare config
+        run: cp _config.site.yml _config.yml
+
+      - name: Install dependencies
+        run: |
+          npm config set registry https://registry.npmmirror.com
+          npm install --omit=dev --no-audit --no-fund
+
+      - name: Build Hexo site
+        run: |
+          npx hexo clean
+          npx hexo generate
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          destination_dir: .
+          full_commit_message: 'deploy: ${{ github.sha }}'
+          enable_jekyll: false
