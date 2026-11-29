@@ -54,8 +54,8 @@ avatar:
 back2top:
   scrollpercent: true
 auto_excerpt:
-  enable: false
-  length: 150
+  enable: true
+  length: 200
 codeblock:
   highlight_theme: night
   copy_button:
@@ -108,7 +108,7 @@ index_generator:
   path: ''
   per_page: 5
   order_by: -date
-excerpt_description: true
+excerpt_description: false
 read_more_btn: true
 scheme: Gemini
 sidebar:
