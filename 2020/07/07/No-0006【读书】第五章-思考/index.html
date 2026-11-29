@@ -2,293 +2,301 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 4.2.1">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+
   <link rel="apple-touch-icon" sizes="180x180" href="/uploads/logo.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/uploads/logo.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/uploads/logo.png">
   <link rel="mask-icon" href="/uploads/logo.png" color="#222">
-  <meta http-equiv="Cache-Control" content="no-transform">
-  <meta http-equiv="Cache-Control" content="no-siteapp">
 
 <link rel="stylesheet" href="/css/main.css">
 
 
-<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css">
-  <link rel="stylesheet" href="/lib/pace/pace-theme-flash.min.css">
-  <script src="/lib/pace/pace.min.js"></script>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pace/1.2.4/themes/blue/pace-theme-flash.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pace/1.2.4/pace.min.js" integrity="sha256-gqd7YTjg/BtfqWSwsJOvndl0Bxc8gFImLEkXQT8+qj0=" crossorigin="anonymous" defer></script>
 
-<script id="hexo-configurations">
-  var NexT = window.NexT || {};
-  var CONFIG = {
-    hostname: new URL('https://springzhc.github.io').hostname,
-    root: '/',
-    scheme: 'Gemini',
-    version: '7.7.0',
-    exturl: true,
-    sidebar: {"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},
-    copycode: {"enable":true,"show_result":true,"style":null},
-    back2top: {"scrollpercent":true,"enable":true,"sidebar":false},
-    bookmark: {"enable":false,"color":"#222","save":"auto"},
-    fancybox: false,
-    mediumzoom: false,
-    lazyload: false,
-    pangu: false,
-    comments: {"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},
-    algolia: {
-      appID: '',
-      apiKey: '',
-      indexName: '',
-      hits: {"per_page":10},
-      labels: {"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}
-    },
-    localsearch: {"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},
-    path: 'search.xml',
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}
-  };
-</script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"springzhc.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.1","exturl":true,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"onmobile":false},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null,"show_result":true},"fold":{"enable":false,"height":500},"language":false,"highlight_theme":"night"},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
-  <meta name="description" content="第五章：思考1.勤于思考遇到问题动脑子想一想其实是根本不费力气的事情，可偏偏很多人最常说的一句话是“想那么多累不累啊？”这话相当古怪，特别是从一个“人”——作为地球上唯一拥有庞大大脑额叶的物种的成员——的口中说出来。 谁也说不清，为什么会有那么高比例的人懒得思考、不愿思考、害怕思考、厌恶思考——这个比例保守估计不会低于80%，而且，剩下的20%中甚至又有80%常常用错误的方法思考。综合来说，在全人">
+    <meta name="description" content="第五章：思考1.勤于思考遇到问题动脑子想一想其实是根本不费力气的事情，可偏偏很多人最常说的一句话是“想那么多累不累啊？”这话相当古怪，特别是从一个“人”——作为地球上唯一拥有庞大大脑额叶的物种的成员——的口中说出来。 谁也说不清，为什么会有那么高比例的人懒得思考、不愿思考、害怕思考、厌恶思考——这个比例保守估计不会低于80%，而且，剩下的20%中甚至又有80%常常用错误的方法思考。综合来说，在全人">
 <meta property="og:type" content="article">
 <meta property="og:title" content="No.0006【读书】第五章：思考">
 <meta property="og:url" content="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/index.html">
 <meta property="og:site_name" content="夜雨无眠">
 <meta property="og:description" content="第五章：思考1.勤于思考遇到问题动脑子想一想其实是根本不费力气的事情，可偏偏很多人最常说的一句话是“想那么多累不累啊？”这话相当古怪，特别是从一个“人”——作为地球上唯一拥有庞大大脑额叶的物种的成员——的口中说出来。 谁也说不清，为什么会有那么高比例的人懒得思考、不愿思考、害怕思考、厌恶思考——这个比例保守估计不会低于80%，而且，剩下的20%中甚至又有80%常常用错误的方法思考。综合来说，在全人">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/images/148_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/images/160_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/images/171_Image_1.png">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
 <meta property="article:published_time" content="2020-07-06T16:00:00.000Z">
-<meta property="article:modified_time" content="2020-07-07T13:30:38.315Z">
+<meta property="article:modified_time" content="2020-07-07T13:30:38.000Z">
 <meta property="article:author" content="Spring&amp;Friends">
 <meta property="article:tag" content="转载">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/images/148_Image_1.png">
+<meta name="twitter:image" content="https://springzhc.github.io/uploads/loading.gif">
+
 
 <link rel="canonical" href="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/">
 
 
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome: false,
-    isPost: true
-  };
-</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/","path":"2020/07/07/No-0006【读书】第五章-思考/","title":"No.0006【读书】第五章：思考"}</script>
 
-  <title>No.0006【读书】第五章：思考 | 夜雨无眠</title>
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>No.0006【读书】第五章：思考 | 夜雨无眠</title>
   
 
+
+
+
+
+
+
+
+  
+  <script size="300" alpha="0.6" zIndex="-1" src="https://cdnjs.cloudflare.com/ajax/libs/ribbon.js/1.0.2/ribbon.min.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+  <script src="/js/third-party/pace.js" defer></script>
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
 
 
   <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
 
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-meta custom-logo">
-
-    <div>
-      <a href="/" class="brand" rel="start">
-        <span class="logo-line-before"><i></i></span>
-        <span class="site-title">夜雨无眠</span>
-        <span class="logo-line-after"><i></i></span>
-      </a>
-    </div>
-        <h1 class="site-subtitle" itemprop="description">/厚积薄发/众志成城/</h1>
-      
-      <a>
-        <img class="custom-logo-image" src="/uploads/avatar.png" alt="夜雨无眠">
-      </a>
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">夜雨无眠</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">厚积薄发，众志成城。</p>
+      <img class="custom-logo-image" src="/uploads/avatar.png" alt="夜雨无眠">
+  </div>
+
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
 
+
 <nav class="site-nav">
-  
-  <ul id="menu" class="menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-fw fa-home"></i>首页</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-fw fa-archive"></i>归档<span class="badge">11</span></a>
-
-  </li>
-        <li class="menu-item menu-item-tags">
-
-    <a href="/tags/" rel="section"><i class="fa fa-fw fa-tags"></i>标签<span class="badge">2</span></a>
-
-  </li>
-        <li class="menu-item menu-item-categories">
-
-    <a href="/categories/" rel="section"><i class="fa fa-fw fa-th"></i>分类<span class="badge">4</span></a>
-
-  </li>
-        <li class="menu-item menu-item-about">
-
-    <a href="/about/" rel="section"><i class="fa fa-fw fa-user"></i>关于</a>
-
-  </li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="home fa-fw"></i>首页</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="archive fa-fw"></i>归档<span class="badge">11</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="tags fa-fw"></i>标签<span class="badge">2</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="th fa-fw"></i>分类<span class="badge">4</span></a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="user fa-fw"></i>关于</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
         </a>
       </li>
   </ul>
-
 </nav>
-  <div class="site-search">
+
+
+
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
     <div class="popup search-popup">
-    <div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container">
-    <input autocomplete="off" autocorrect="off" autocapitalize="none"
-           placeholder="搜索..." spellcheck="false"
-           type="text" id="search-input">
-  </div>
-  <span class="popup-btn-close">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div id="search-result"></div>
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div></template>
 
-</div>
-<div class="search-pop-overlay"></div>
+</header>
+        
+  
+  <aside class="sidebar">
 
-  </div>
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%BA%94%E7%AB%A0%EF%BC%9A%E6%80%9D%E8%80%83"><span class="nav-number">1.</span> <span class="nav-text">第五章：思考</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E5%8B%A4%E4%BA%8E%E6%80%9D%E8%80%83"><span class="nav-number">1.1.</span> <span class="nav-text">1.勤于思考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-%E6%80%9D%E7%BB%B4%E9%99%B7%E9%98%B1"><span class="nav-number">1.2.</span> <span class="nav-text">2.思维陷阱</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A6%82%E5%BF%B5%E4%B8%8D%E6%B8%85"><span class="nav-number">1.2.1.</span> <span class="nav-text">概念不清</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8B%92%E7%BB%9D%E6%8E%A5%E5%8F%97%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7"><span class="nav-number">1.2.2.</span> <span class="nav-text">拒绝接受不确定性</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-%E5%9B%A0%E6%9E%9C%E5%85%B3%E7%B3%BB"><span class="nav-number">1.3.</span> <span class="nav-text">3.因果关系</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9F%BA%E7%A1%80"><span class="nav-number">1.3.1.</span> <span class="nav-text">基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%8C%E7%9B%B2%E6%B5%8B%E8%AF%95"><span class="nav-number">1.3.2.</span> <span class="nav-text">双盲测试</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%87%AA%E8%AF%81%E9%A2%84%E8%A8%80"><span class="nav-number">1.3.3.</span> <span class="nav-text">自证预言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%B0%8F%E7%BB%93"><span class="nav-number">1.3.4.</span> <span class="nav-text">小结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#4-%E9%80%86%E5%91%BD%E9%A2%98"><span class="nav-number">2.</span> <span class="nav-text">4.逆命题</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#5-%E4%B8%BE%E8%AF%81%E8%B4%A3%E4%BB%BB"><span class="nav-number">2.1.</span> <span class="nav-text">5.举证责任</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#6-%E6%A1%88%E4%BE%8B%E5%B1%80%E9%99%90"><span class="nav-number">2.2.</span> <span class="nav-text">6.案例局限</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#7-%E5%AF%B9%E7%AB%8B%E8%AE%BA%E8%AF%81"><span class="nav-number">2.3.</span> <span class="nav-text">7.对立论证</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#8-%E5%BC%A0%E5%86%A0%E6%9D%8E%E6%88%B4"><span class="nav-number">2.4.</span> <span class="nav-text">8.张冠李戴</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#9-%E6%84%9F%E6%82%9F%E4%B8%8E%E9%81%93%E7%90%86"><span class="nav-number">2.5.</span> <span class="nav-text">9.感悟与道理</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#10-%E5%85%8B%E6%9C%8D%E6%81%90%E6%83%A7"><span class="nav-number">2.6.</span> <span class="nav-text">10.克服恐惧</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#11-%E8%BE%85%E5%8A%A9%E5%B7%A5%E5%85%B7"><span class="nav-number">2.7.</span> <span class="nav-text">11.辅助工具</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Spring&Friends"
+      src="/uploads/logo.png">
+  <p class="site-author-name" itemprop="name">Spring&Friends</p>
+  <div class="site-description" itemprop="description">博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。</div>
 </div>
-    </header>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">11</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <span class="exturl" data-url="aHR0cHM6Ly9naXRodWIuY29tL1NwcmluZ3poYw==" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;Springzhc"><i class="github fa-fw"></i>GitHub</span>
+      </span>
+      <span class="links-of-author-item">
+        <span class="exturl" data-url="bWFpbHRvOnNwcmluZ3poY0BpY2xvdWQuY29t" title="E-Mail → mailto:springzhc@icloud.com"><i class="envelope fa-fw"></i>E-Mail</span>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <span class="exturl cc-opacity" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></span>
+  </div>
+
+        </div>
+      </div>
+    </div>
 
     
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+  </aside>
 
 
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
+    </div>
 
-          <div class="content">
-            
+    <div class="main-inner post posts-expand">
 
-  <div class="posts-expand">
-      
+
+  
+
+
+<div class="post-block">
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block " lang="zh-CN">
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
     <link itemprop="mainEntityOfPage" href="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/uploads/logo.png">
       <meta itemprop="name" content="Spring&Friends">
-      <meta itemprop="description" content="博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。">
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
       <meta itemprop="name" content="夜雨无眠">
+      <meta itemprop="description" content="博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="No.0006【读书】第五章：思考 | 夜雨无眠">
+      <meta itemprop="description" content="">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           No.0006【读书】第五章：思考
-        </h2>
+        </h1>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-calendar-o"></i>
-              </span>
-              <span class="post-meta-item-text">发表于</span>
-              
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
 
-              <time title="创建时间：2020-07-07 00:00:00 / 修改时间：21:30:38" itemprop="dateCreated datePublished" datetime="2020-07-07T00:00:00+08:00">2020-07-07</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-folder-o"></i>
-              </span>
-              <span class="post-meta-item-text">分类于</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E8%AF%BB%E4%B9%A6/" itemprop="url" rel="index">
-                    <span itemprop="name">读书</span>
-                  </a>
-                </span>
-                  ，
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E8%AF%BB%E4%B9%A6/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/" itemprop="url" rel="index">
-                    <span itemprop="name">时间管理</span>
-                  </a>
-                </span>
-            </span>
+      <time title="创建时间：2020-07-07 00:00:00 / 修改时间：21:30:38" itemprop="dateCreated datePublished" datetime="2020-07-07T00:00:00+08:00">2020-07-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%AF%BB%E4%B9%A6/" itemprop="url" rel="index"><span itemprop="name">读书</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%AF%BB%E4%B9%A6/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/" itemprop="url" rel="index"><span itemprop="name">时间管理</span></a>
+        </span>
+    </span>
 
-          
-            <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv" style="display: none;">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-eye"></i>
-              </span>
-              <span class="post-meta-item-text">阅读次数：</span>
-              <span id="busuanzi_value_page_pv"></span>
-            </span><br>
-            <span class="post-meta-item" title="本文字数">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-file-word-o"></i>
-              </span>
-                <span class="post-meta-item-text">本文字数：</span>
-              <span>31k</span>
-            </span>
-            <span class="post-meta-item" title="阅读时长">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-clock-o"></i>
-              </span>
-                <span class="post-meta-item-text">阅读时长 &asymp;</span>
-              <span>28 分钟</span>
-            </span>
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-lines"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>31k</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>28 分钟</span>
+    </span>
+</div>
 
         </div>
       </header>
@@ -296,11 +304,8 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-        <h1 id="第五章：思考"><a href="#第五章：思考" class="headerlink" title="第五章：思考"></a>第五章：思考</h1><h2 id="1-勤于思考"><a href="#1-勤于思考" class="headerlink" title="1.勤于思考"></a>1.勤于思考</h2><p>遇到问题动脑子想一想其实是根本不费力气的事情，可偏偏很多人最常说的一句话是“想那么多累不累啊？”这话相当古怪，特别是从一个“人”——作为地球上唯一拥有庞大大脑额叶的物种的成员——的口中说出来。</p>
-<p>谁也说不清，为什么会有那么高比例的人懒得思考、不愿思考、害怕思考、厌恶思考——这个比例保守估计不会低于80%，而且，剩下的20%中甚至又有80%常常用错误的方法思考。综合来说，在全人类中能用简单且清楚的方式把问题想明白的人几乎不到4%。这4%的人，绝大多数最终选择了沉默或者成为负面力量的帮凶。从这个角度看待历史，可能会得到令人胆寒的结论：人类发展史就是极少数想明白了的人不停挣扎的同时，被绝大多数想不明白的人谩骂、侮辱、陷害、谋杀的历史。人都有大脑，闲置还是使用，是个问题。有脑子却不用等于没脑子。如果用，那么应该怎么用就是一个更重要的问题。这是一个人的选择，这是一个人的<span class="exturl" data-url="aHR0cDovL2dvby5nbC93S2swRQ==" title="http://goo.gl/wKk0E">奥德赛<i class="fa fa-external-link"></i></span>。<span class="exturl" data-url="aHR0cDovL2dvby5nbC81N3EzQw==" title="http://goo.gl/57q3C">海妖<i class="fa fa-external-link"></i></span>的歌声无孔不入——而我们除了耐心之外却没有任何其他抵御工具，“路漫漫其修远兮，吾将上下而求索”。</p>
+    <div class="post-body" itemprop="articleBody"><h1 id="第五章：思考"><a href="#第五章：思考" class="headerlink" title="第五章：思考"></a>第五章：思考</h1><h2 id="1-勤于思考"><a href="#1-勤于思考" class="headerlink" title="1.勤于思考"></a>1.勤于思考</h2><p>遇到问题动脑子想一想其实是根本不费力气的事情，可偏偏很多人最常说的一句话是“想那么多累不累啊？”这话相当古怪，特别是从一个“人”——作为地球上唯一拥有庞大大脑额叶的物种的成员——的口中说出来。</p>
+<p>谁也说不清，为什么会有那么高比例的人懒得思考、不愿思考、害怕思考、厌恶思考——这个比例保守估计不会低于80%，而且，剩下的20%中甚至又有80%常常用错误的方法思考。综合来说，在全人类中能用简单且清楚的方式把问题想明白的人几乎不到4%。这4%的人，绝大多数最终选择了沉默或者成为负面力量的帮凶。从这个角度看待历史，可能会得到令人胆寒的结论：人类发展史就是极少数想明白了的人不停挣扎的同时，被绝大多数想不明白的人谩骂、侮辱、陷害、谋杀的历史。人都有大脑，闲置还是使用，是个问题。有脑子却不用等于没脑子。如果用，那么应该怎么用就是一个更重要的问题。这是一个人的选择，这是一个人的<a target="_blank" rel="noopener" href="http://goo.gl/wKk0E">奥德赛</a>。<a target="_blank" rel="noopener" href="http://goo.gl/57q3C">海妖</a>的歌声无孔不入——而我们除了耐心之外却没有任何其他抵御工具，“路漫漫其修远兮，吾将上下而求索”。</p>
 <p>思考，更准确地说，<u>独立思考</u>，只不过是从别人那里知道一个结论的时候，自己动脑重新推演一遍，看看得出结论的过程有没有漏洞，有没有不合理的地方，衡量一下结论到底有多少道理的过程。这个过程没那么复杂，也没什么玄妙，<br>不过是一个正常的有脑子的人应该做的事情而已。</p>
 <blockquote>
 <p>我个人一直坚持把“Critical Thinking”理解为“独立思考”，而不是“批判性思考”或“批判性思维”。“批判”在中文语境中有着不少与“Critical Thinking”并不相干甚至相左的含意。在中文语境里，“批判”这个词，从新文化运动开始直至今日，总是与“阶级”、“立场”这类的词有着紧密联系，而与“思考”、“思维”或者“思考方式”、“思维方式”并无关联，偶尔有关联也常常是对思考和思维起着负面的作用。</p>
@@ -309,7 +314,7 @@
 <p>在深入探究思维陷阱之前，先让我们多花一点时间讨论一下“迷信权威”这个问题。在常见的思维谬误中，“诉诸权威”与“诉诸情感”一样被列为有逻辑错误嫌疑的辩论方式。首先，权威不一定正确；其次，对正确的权威信息很多人的理解并不正确；再次，权威可能别有用心；最后，权威可能并不存在。由此可见，迷信权威诚然不对，但鄙视一切权威无疑也有偏颇——总是有真正负责任的专家、权威存在。现在的问题是：我们应该在多大程度上相信权威？</p>
 <p>诉诸权威，本质上源自人们对确定的渴求。面对未知，我们希望有人能够清晰解答；面对争议，我们希望有人能够一锤定音。可我们总是无法如愿。其实这也没什么可抱怨的，因为我们就生活在一个不确定的世界里。然而，没有几人愿意最终面对不确定的答案、不确定的结果。这样看来，“固执己见”和“六神无主”应该是近义词。</p>
 <p>正确对待权威并非易事，但是很多人不能正确对待常识就真的令人非常震惊。观察一下生活，观察一下人群，我们会发现很多人对权威迷信到漠视常识、遗忘常识的地步。我们的思维误区中有一个盲点被称为“一厢情愿”，这个东西再加上源自无知、恐惧、懒惰的“迷信权威”，就几乎必然会出现漠视常识、遗忘常识的结果。</p>
-<p><span class="exturl" data-url="aHR0cDovL2dvby5nbC9QVFdOTw==" title="http://goo.gl/PTWNO">钱理群<i class="fa fa-external-link"></i></span>先生曾<u>回忆</u>道：</p>
+<p><a target="_blank" rel="noopener" href="http://goo.gl/PTWNO">钱理群</a>先生曾<u>回忆</u>道：</p>
 <blockquote>
 <p>参见《话说周氏兄弟：北大演讲录》，钱理群著，第185～187页。</p>
 <p>一九五八年……当时《中国青年报》报道：贵州省金沙县（中国最穷的地方）一个社创造了单季亩产水稻三千零二十五斤的纪录。几天之后，《人民日报》报道：甘肃省某社在二分五的山地上，一青年突击队创造了亩产马铃薯一万七千四百一十斤的全国高额丰产纪录。紧接着，《人民日报》报道：河北省静海县陈官屯用五天时间建成一个水利发电站。《浙江日报》报道：浙江省一个多月发展的民办学校达八千五百一十六所。新华社报道：河南省遂平县卫星农业社五亩小麦产二千一百零五斤。一天后，湖北省谷城县东尼社宣布：亩产二千三百五十七斤，创了新纪录。两天后河南卫星社又放第二颗卫星：亩产三千五百三十斤。四天后，河北省临漳县红光社又宣布亩产高达三千六百五十斤。同一天，同属湖北谷城县的星光社宣布创四千三百五十三斤新记录。二十天后，河南省西平县和平社又宣布，达到亩产七千三百二十斤。一个月之内神奇般地上升，各路诸侯都是“各领风骚三五天”。到九月一日一颗特大卫星把全国人都惊得目瞪口呆：河北省徐水县宣布，亩产山药蛋一百二十万斤，要创造一棵白菜五百斤，小麦亩产十二万斤，皮棉亩产五千斤，全县粮食亩产二千斤的高产卫星。《人民日报》报道，徐水人民公社将在不远的将来把社员们带入人类历史上最高的仙境，这就是各尽所能，各取所需的自由王国的时代，跑步进入共产主义。毛泽东非常兴奋地跑到徐水，问：粮食产这么多放到哪儿去？肉产那么多，怎么吃呀？</p>
@@ -324,13 +329,13 @@
 <p>举例来说，在工作岗位上，有些人像顶着一颗榆木脑袋一样，只做领导要求做的事情，但往往连被要求做的事情都做不好。很多时候，这些人并不是偷懒，而是长期养成的习惯（回避思考的思维模式）造就了他们的行为模式——他们根本想不出该干的是什么，所以只求把领导交代的任务完成以保饭碗。可是，他们甚至连该怎么干好那些被交代的任务都想不清楚，因为他们的脑袋从未“用进”、只曾“废退”，早就退化成了实心的榆木疙瘩，没什么用处。</p>
 <p>而另外一些人（肯定是少数），在接到任何任务之后，都勤于琢磨，思考该任务的目标、实质、意义，再据此思考完成该任务的方法。于是，他们会为了完成任务、实现目标，去做很多领导原本未曾交代的事情，最终，他们不仅能完成任务，还常常有很多意外收获……</p>
 <p>这就是差别。前者往往在一个工作岗位上“兢兢业业”、“勤勤恳恳”，却“一无是处”、“碌碌无为”，后者却在同样的时间里“一步一个脚印”，“步步高升”……后者逐渐会拥有更多的机会，占据更大的平台，最终与前者成为两个完全不同世界的人。</p>
-<p>很多人就是这样，坚持拒绝思考，然后用天下最累的方式生活而不自知。大哲学家<span class="exturl" data-url="aHR0cDovL2dvby5nbC9MWmQ2VA==" title="http://goo.gl/LZd6T">罗素<i class="fa fa-external-link"></i></span>曾观察到这个现象，他为之奇怪并慨叹，“<u>很多人宁愿死也不愿思考</u>”，然后戏谑道，“<u>实际上，他们确实死得很快</u>。”</p>
+<p>很多人就是这样，坚持拒绝思考，然后用天下最累的方式生活而不自知。大哲学家<a target="_blank" rel="noopener" href="http://goo.gl/LZd6T">罗素</a>曾观察到这个现象，他为之奇怪并慨叹，“<u>很多人宁愿死也不愿思考</u>”，然后戏谑道，“<u>实际上，他们确实死得很快</u>。”</p>
 <blockquote>
 <p>Most people would die sooner than think — in fact they do so.<br><br> — Bertrand Russell，<em>In The ABC of Relativity</em>，1925，P.166</p>
 </blockquote>
-<h2 id="2-思维陷阱"><a href="#2-思维陷阱" class="headerlink" title="2.思维陷阱"></a>2.思维陷阱</h2><p>维基百科上有一个<span class="exturl" data-url="aHR0cDovL2dvby5nbC9PQVpi" title="http://goo.gl/OAZb">专门的页面<i class="fa fa-external-link"></i></span>，上面罗列了常见的形式逻辑错误和非形式逻辑错误。但实际上，导致人们犯这些逻辑错误最重要的原因只有两个——概念不清和拒绝接受不确定性。</p>
+<h2 id="2-思维陷阱"><a href="#2-思维陷阱" class="headerlink" title="2.思维陷阱"></a>2.思维陷阱</h2><p>维基百科上有一个<a target="_blank" rel="noopener" href="http://goo.gl/OAZb">专门的页面</a>，上面罗列了常见的形式逻辑错误和非形式逻辑错误。但实际上，导致人们犯这些逻辑错误最重要的原因只有两个——概念不清和拒绝接受不确定性。</p>
 <h3 id="概念不清"><a href="#概念不清" class="headerlink" title="概念不清"></a>概念不清</h3><p>人们为了能够认知、思考、交流，必须不停地创造新的概念。可以想见，最初人类只有一些很具体的实义概念，比如肉、水、火、牛、蛇等。随着对周遭的认知程度越来越广泛、越来越深入，人类开始创造一些概念以指称那些看不见、摸不着却又确实存在的东西，比如毒、气、智等。有些概念一直沿用到今天，是因为那些认知从一开始就是正确的，或者到现在也没发现有必要丢弃。然而，更多的概念（准确地说，无数的概念），则在人们不停地修正认知、追求真理的过程中被更正或者丢弃。</p>
-<p>比如，“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9WaXl5eQ==" title="http://goo.gl/Viyyy">燃素<i class="fa fa-external-link"></i></span>”就是这样一个概念。这一概念出现在17世纪，当时人们尚不了解燃烧的机理，也不了解空气的成分，只有一个笼统的“空气”的概念，没有氧气、氮气之类的概念，更不用提“氧化作用”了。但是，人们需要对某些现象做出解释。于是，有化学家提出了“燃素”概念，对应的理论是：可燃烧的物体中含有一种物质，即“燃素”，所以它们才能燃烧。当然，今天这个概念已被彻底弃用，与此相关的理论也早已被证明是错误的。</p>
+<p>比如，“<a target="_blank" rel="noopener" href="http://goo.gl/Viyyy">燃素</a>”就是这样一个概念。这一概念出现在17世纪，当时人们尚不了解燃烧的机理，也不了解空气的成分，只有一个笼统的“空气”的概念，没有氧气、氮气之类的概念，更不用提“氧化作用”了。但是，人们需要对某些现象做出解释。于是，有化学家提出了“燃素”概念，对应的理论是：可燃烧的物体中含有一种物质，即“燃素”，所以它们才能燃烧。当然，今天这个概念已被彻底弃用，与此相关的理论也早已被证明是错误的。</p>
 <p>在相当长的一段时间里，那些今天已经被弃用的概念并非一无是处。哪怕是那些今天已经被证明为错误的东西，在人类的求知过程中依然扮演着不可或缺的角色——因为进步过程从本质上看其实就是不断地“试错”。然而，如果一些概念在早就可以证明其无效、无用，甚至在只能造成曲解和误导的情况下依然被坚持使用，就是非常荒唐的事情了。中国历史上五行、八卦、风水之类的概念就是如此，即便它们早已不是具备“适用性”的概念，依然有很多人基于种种目的、种种原因、种种诉求，把它们死死抱住，让它们一次又一次地死灰复燃。</p>
 <p>我们对这个世界的认知充满了困难。我们不停地修订和增补一些必要的（或至少是暂时必要的）概念，证伪和丢弃那些错误的、不必要的概念，就是为了能把这个世界看得更清楚。我们与我们所生存的世界之间就好像有一层毛玻璃一样，我们把所应用的概念打磨得越准确，就相当于把那层毛玻璃打磨得越透明，把这世界看得越清楚。但是，如果让一些错误的、不必要的概念死灰复燃，就会把那层毛玻璃弄得更厚、更不透明——所谓“混淆视听”。</p>
 <p>其实我们说某个人“脑子清楚”，就是指那个人的脑子里没有那些乱七八糟的、毫无必要的、不讲根据的、混淆视听的概念。或者说，他可以清楚地了解哪些概念是什么样的，以至一切在他的脑子里都非常清楚。</p>
@@ -344,11 +349,11 @@
 <p>很多学生讨厌历史课，其实只是没弄明白<u>“历史”与“历史书”之间的重要差异</u>……</p>
 <p>学习任何一门学科，都最好先去读一下该学科的发展史，这是最好的起点。可惜，大多数人一直讨厌历史……</p>
 </blockquote>
-<p>反过来，永远都是那些能把概念理解透彻、区分清楚的人才能清楚地思考，进而改变整个世界——        </p>
+<p>反过来，永远都是那些能把概念理解透彻、区分清楚的人才能清楚地思考，进而改变整个世界——		</p>
 <blockquote>
 <p>华盛顿等人想明白了“三权”是可以分开的，造就了今天的美国；</p>
 <p>邓小平弄清楚了“政治”与“经济”是可以分开的，造就了今天的中国；</p>
-<p>有程序员琢磨出“内容”与“表现形式”是可以分开的，于是，在“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9MeWhxWQ==" title="http://goo.gl/LyhqY">超文本标记语言<i class="fa fa-external-link"></i></span>”之外有了“<span class="exturl" data-url="aHR0cDovL2dvby5nbC91ZTJIQQ==" title="http://goo.gl/ue2HA">层叠样式表<i class="fa fa-external-link"></i></span>”，整个互联网随之改变……</p>
+<p>有程序员琢磨出“内容”与“表现形式”是可以分开的，于是，在“<a target="_blank" rel="noopener" href="http://goo.gl/LyhqY">超文本标记语言</a>”之外有了“<a target="_blank" rel="noopener" href="http://goo.gl/ue2HA">层叠样式表</a>”，整个互联网随之改变……</p>
 </blockquote>
 <p>所以，本书强调“时间不可管理”、“我们只能管理自己”，并非咬文嚼字。“时间管理”和“自我管理”是完全不同的概念——焦点不同，方法不同，效果不同……但是，很多人没想过这事，在他们的世界里，这两个概念从来没有被仔细定义、认真区分过，故而他们的思考和判断在这方面都是模糊的，据此做出的决定即便是对的，也不过是撞大运得来的而已。而“撞大运”的特点是：这次运气好，会导致将来运气必然不好，因为运气好的概率不可能很高——根据“运气”的定义，概率高了，就用不着运气了。</p>
 <h3 id="拒绝接受不确定性"><a href="#拒绝接受不确定性" class="headerlink" title="拒绝接受不确定性"></a>拒绝接受不确定性</h3><p>前文曾经讨论过，远古时代的人遇到问题后，<u>因为笃信“万事必有因果”，所以会在没有任何“合理解释”的情况下认为问题产生的原因“只能是神的力量”</u>。不夸张地说，神与怪，都只是人们基于种种原因坚决“拒绝接受不确定性”而产生的“应景解释”而已。前文也曾经提到过一个我们必须接受的现实：未知永远存在。从本质上来看，不确定性和未知是一回事。</p>
@@ -360,7 +365,7 @@
 <p>有些人非常可笑，他们一方面害怕复杂，同时又迷信复杂。有时候道理简单明了，他们不相信，非要相信玄的东西；有时候方法既简单又有效，他们不相信，以为只有复杂的手段才能解决问题……</p>
 </blockquote>
 <p>不接受，或者不勇于接受不确定性，会直接导致很多认知上和逻辑上的错误。由此引起的逻辑错误实际上是心理问题，而并非只是欠缺逻辑学训练。很多人接受过逻辑训练，也依然常常掉进逻辑错误的陷阱，原因就在于他们从本质上就是不现实的人。所有“仓促的结论（hasty conclusion）”、“仓促的概括（hasty generalization）”、“过分简单化（over simplification）”，从根源上来看，都是由拒绝接受不确定性造成的。所有的粗暴二分法（false dichotomy）也是拒绝接受不确定性所造成的结果，犯这种逻辑错误的人，往往暗自希望自己的二分法能够概括一切情况，却在不知不觉间把不确定的因素排除在外。</p>
-<h2 id="3-因果关系"><a href="#3-因果关系" class="headerlink" title="3.因果关系"></a>3.因果关系</h2><p>人类的思考离不开对因果关系的分析。人们根深蒂固地认为因果关系无所不在，而大多情况下事实也确实如此。可问题在于，因果关系分析往往并不像看上去那么简单，人们也常常由于<span class="exturl" data-url="aHR0cDovL2dvby5nbC9RREY1Rg==" title="http://goo.gl/QDF5F">因果关系分析错误<i class="fa fa-external-link"></i></span>而得出错误的结论且不自知，进而莫名其妙地做出错误的决定，走上错误的路。走在错误的路上，时间越久，效率越高，结果越可怕。</p>
+<h2 id="3-因果关系"><a href="#3-因果关系" class="headerlink" title="3.因果关系"></a>3.因果关系</h2><p>人类的思考离不开对因果关系的分析。人们根深蒂固地认为因果关系无所不在，而大多情况下事实也确实如此。可问题在于，因果关系分析往往并不像看上去那么简单，人们也常常由于<a target="_blank" rel="noopener" href="http://goo.gl/QDF5F">因果关系分析错误</a>而得出错误的结论且不自知，进而莫名其妙地做出错误的决定，走上错误的路。走在错误的路上，时间越久，效率越高，结果越可怕。</p>
 <h3 id="基础"><a href="#基础" class="headerlink" title="基础"></a>基础</h3><p>分析任何因果关系，比如针对“因为A，所以B”，基本上只需要从3个层面去审视：</p>
 <blockquote>
 <p>▷<u>A不一定是B的理由</u>。</p>
@@ -400,18 +405,18 @@
 <p>所以，环境会“非常智能地”对身处其中的每一个人做出与其行动相应的反馈——大多数人都没仔细想过这件事。这样说来，不管我们用心与否，我们都在对周遭的环境不停地发出相应的信号，而构成环境的人们会接收到这个信号并做出相应的反馈——不管是有意的还是无意的，不管是有针对性的还是无针对性的……从另一个角度讲，作为一个活生生的人，我们当然也会不停地接收各种各样的信号——尽管我们可能并非意识清楚地了解这些信号之中的大多数是在回应自己先前发出的信号——不管愿意还是不愿意，有意识还是无意识，我们都会或多或少地根据它们做出自己的进一步回应……无形之间，我们就在被环境塑造。可是，与此同时，正在塑造我们的这个环境，也是我们自己（参与）塑造的……</p>
 <p>以上的简单分析告诉了我们一个深刻却又清楚的道理：要做一个用心的人，要用心做事，因为这世界其实也是有“心”的。</p>
 <h3 id="双盲测试"><a href="#双盲测试" class="headerlink" title="双盲测试"></a>双盲测试</h3><p>没有哪一个领域可以像医学领域那样处处存在“人命关天”的决策。所以，开发、研制、应用各种医药和医疗手段都需要小心翼翼，研究和实践随时随刻都是如履薄冰。不管是中国的扁鹊、李时珍，还是古希腊的希波克拉底，从本质上来看，都是因为在实践中分辨因果关系的能力异于常人才成为“神医”的。然而，即便是这种“神医”，也极大程度地受到自身以及自身经验的局限。而从现代医学的角度来看，他们绝称不上“神”，他们对疾病的各种理解以及治疗手段甚至可能不及格。</p>
-<p>在医学发展的过程中，对“安慰剂效应”的认识有着很重要的影响。现代医学对安慰剂的认识是从<span class="exturl" data-url="aHR0cDovL2dvby5nbC96NG15Sw==" title="http://goo.gl/z4myK">亨利·诺尔斯·比彻<i class="fa fa-external-link"></i></span>开始的。1955年，他在<span class="exturl" data-url="aHR0cDovL2dvby5nbC8yZmFoRg==" title="http://goo.gl/2fahF">《行之有效的安慰剂》<i class="fa fa-external-link"></i></span>一文中分析了涉及1082个患者的15个临床试验，得出的结论是，平均35.2±2.2%的治疗效果来自安慰剂。安慰剂效应的一个比较        </p>
-<p>好的通俗解释版本是电影<span class="exturl" data-url="aHR0cDovL2dvby5nbC9OVExVQQ==" title="http://goo.gl/NTLUA">《火柴人》<i class="fa fa-external-link"></i></span>，有兴趣的读者不妨找来看看。</p>
+<p>在医学发展的过程中，对“安慰剂效应”的认识有着很重要的影响。现代医学对安慰剂的认识是从<a target="_blank" rel="noopener" href="http://goo.gl/z4myK">亨利·诺尔斯·比彻</a>开始的。1955年，他在<a target="_blank" rel="noopener" href="http://goo.gl/2fahF">《行之有效的安慰剂》</a>一文中分析了涉及1082个患者的15个临床试验，得出的结论是，平均35.2±2.2%的治疗效果来自安慰剂。安慰剂效应的一个比较		</p>
+<p>好的通俗解释版本是电影<a target="_blank" rel="noopener" href="http://goo.gl/NTLUA">《火柴人》</a>，有兴趣的读者不妨找来看看。</p>
 <p>为了消除安慰剂效应的影响，鉴定医疗方法是否真正有效，人们进一步发明了“双盲测试”检验方法。在“双盲测试”出现之前，可以说，医学和医疗领域基本还处在“黑暗时代”。毫不夸张地说，“双盲测试”的出现标志着现代医学文明的开始。这里用以下的例子简单说明一下“双盲测试”的操作方法。</p>
 <blockquote>
 <p>一种新的药物研制出来后，需要测试并明确其真实效果才能投入使用。研究人员会招募一群病人作为被测试者。被测试者分为两组，一组服用新研制出来的药物，而另外一组服用看起来一模一样但没有任何药力的安慰剂。他们无从知晓自己服用的是药物还是安慰剂——事实上，他们都认为自己服用的是药物。此为“一盲”。不同于测试者，发放药品的工作人员是知道测试者中一定有服用安慰剂的，但这些工作人员也不知道自己手中的药片哪些是新药、哪些是安慰剂。他们的工作只是把标记着号码的药盒发给相应编号的测试者。此为另“一盲”。研究人员则要在“局外”观察、记录、监视被测试者（病人）的治疗效果。</p>
 <p>服用新药的被测试者中可能会有一部分人病情好转，而服用安慰剂的被测试者中也可能会有一部分人病情好转——这是可以观察到的。将服用安慰剂后病情好转的比例与服用新药后病情好转的比例进行比较，就可以了解新药的实际效果。如果两个比例相当（比如均为30%），就说明新药几乎是无用的，它的作用与没有任何药力的安慰剂差不多。</p>
 </blockquote>
 <p>可是，服用“安慰剂”的被测试者病情怎么可能会好转呢？他们服用的不是没有任何药力的安慰剂吗？问题就在这里。尽管服用的是安慰剂，但被测试者自己却以为是新药，也会因此积极配合“治疗”（例如按时进餐、按时睡觉），同时，被测试者的心理状态会因服用“药物”（其实是安慰剂）发生改变，而“药物”会影响他的生理状态——起码一个人的心情会影响他的免疫系统的状态。事实上，很多疾病都可能不治而愈（最明显的例子是轻度感冒和轻度过敏）。而实际的调查结果也显示：人群中也有差不多⅓的人更易受到（来自他人或来自自身的）心理暗示的影响。也就是说，他们更可能在服用安慰剂后病情真正好转。</p>
-<p>举一个例子。2000年之前，约有6500名病人接受了称作“激光心肌血运重建术”的心脏手术。简单地说，该手术就是通过使用激光在心脏上面烧灼一系列小孔或通道，来试图减轻心绞痛造成的严重胸痛。然而，纽约<span class="exturl" data-url="aHR0cDovL2dvby5nbC9aZGlYcA==" title="http://goo.gl/ZdiXp">雷诺克斯—希尔心血管研究院<i class="fa fa-external-link"></i></span>的心脏病学专家马丁·莱昂怀疑这种手术的实际功效。于是，莱昂与同事设计出了一种技术性伪装，前后为25个医疗中心的500名病人分别给予激光心肌血运重建术治疗或模拟疗法治疗。经过一系列研究，莱昂在2000年经导管心血管治疗大会上发表了他的相关报告，得出结论：“两种治疗效果完全没有差别”。长达6个月的研究表明，治疗组和安慰组在运动能力改善方面显示出相同的效果，两组表现出的改善水平也相同，“这种激光疗法，曾经被吹捧为改善心绞痛和提高运动能力的新手段，但它其实只是一种有效的安慰剂。”</p>
-<p>现代人很难想象过去的人是怎么活过来的——中国人得了痨病要吃人血馒头（鲁迅的小说《药》里就有详细的刻画），美国人不管是什么病，只要严重了就使用放血疗法（据说美国总统<span class="exturl" data-url="aHR0cDovL2dvby5nbC9FWW9WaQ==" title="http://goo.gl/EYoVi">华盛顿<i class="fa fa-external-link"></i></span>就是被放血疗法弄死的）。这些事现在几乎不会发生了，但我们今天所生存的世界其实依然没有想象中那么光明。观察一下教育领域：有多少教师真心宣扬的方法能够通过“双盲测试”？理论上的比例应该低得惊人。这种情况没有引起重视只不过是因为在教育领域中很难应用“双盲测试”作为检验手段罢了，如是，“鱼龙混杂”的现象自然无法避免，我们也便只能“见怪不怪”。<br>尽管很难用“双盲测试”检验教学手段，但这种思考模式仍然可以给我们提供一种审视教学手段和学习方法的理论依据。由此我们可以想到，无论是什么学习方法，都可能有⅓的人由于安慰剂效应而宣称自己确实受益（注意，他们无意欺骗，他们是真诚的）。很多人宣称某种学习方法神奇，可能只是因为他们确实看到了很多的“成功案例”，却没看到或者忽略了更多的“失败案例”（他们同样并非故意）。</p>
+<p>举一个例子。2000年之前，约有6500名病人接受了称作“激光心肌血运重建术”的心脏手术。简单地说，该手术就是通过使用激光在心脏上面烧灼一系列小孔或通道，来试图减轻心绞痛造成的严重胸痛。然而，纽约<a target="_blank" rel="noopener" href="http://goo.gl/ZdiXp">雷诺克斯—希尔心血管研究院</a>的心脏病学专家马丁·莱昂怀疑这种手术的实际功效。于是，莱昂与同事设计出了一种技术性伪装，前后为25个医疗中心的500名病人分别给予激光心肌血运重建术治疗或模拟疗法治疗。经过一系列研究，莱昂在2000年经导管心血管治疗大会上发表了他的相关报告，得出结论：“两种治疗效果完全没有差别”。长达6个月的研究表明，治疗组和安慰组在运动能力改善方面显示出相同的效果，两组表现出的改善水平也相同，“这种激光疗法，曾经被吹捧为改善心绞痛和提高运动能力的新手段，但它其实只是一种有效的安慰剂。”</p>
+<p>现代人很难想象过去的人是怎么活过来的——中国人得了痨病要吃人血馒头（鲁迅的小说《药》里就有详细的刻画），美国人不管是什么病，只要严重了就使用放血疗法（据说美国总统<a target="_blank" rel="noopener" href="http://goo.gl/EYoVi">华盛顿</a>就是被放血疗法弄死的）。这些事现在几乎不会发生了，但我们今天所生存的世界其实依然没有想象中那么光明。观察一下教育领域：有多少教师真心宣扬的方法能够通过“双盲测试”？理论上的比例应该低得惊人。这种情况没有引起重视只不过是因为在教育领域中很难应用“双盲测试”作为检验手段罢了，如是，“鱼龙混杂”的现象自然无法避免，我们也便只能“见怪不怪”。<br>尽管很难用“双盲测试”检验教学手段，但这种思考模式仍然可以给我们提供一种审视教学手段和学习方法的理论依据。由此我们可以想到，无论是什么学习方法，都可能有⅓的人由于安慰剂效应而宣称自己确实受益（注意，他们无意欺骗，他们是真诚的）。很多人宣称某种学习方法神奇，可能只是因为他们确实看到了很多的“成功案例”，却没看到或者忽略了更多的“失败案例”（他们同样并非故意）。</p>
 <p>现在的问题是，既然总有⅓的人的学习会受到“安慰剂效应”的影响，最终学习效果出现之前我们又无法确定究竟是哪⅓的人会受到这种影响，那我们要不要提前告诉他们真相呢？如果我们告诉他们，也就意味着我们实际上在使那⅓的人（尽管我们并不知道那⅓的人究竟是哪些人）失去获得奇迹的机会；如果我们不告诉他们，也就意味着我们将浪费⅔的人的时间和精力。考虑到学习是大部分年轻人最主要的日常行为，正在学习的人群中又以年轻人居多，浪费的就不仅仅是时间和精力了，还有青春，甚至生命。</p>
-<h3 id="自证预言"><a href="#自证预言" class="headerlink" title="自证预言"></a>自证预言</h3><p><span class="exturl" data-url="aHR0cDovL2dvby5nbC9pdXowMw==" title="http://goo.gl/iuz03">罗伯特·莫顿<i class="fa fa-external-link"></i></span>教授发现了这种现象，并将其命名为“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9SeVdC" title="http://goo.gl/RyWB">自证预言<i class="fa fa-external-link"></i></span>”，即如果人们相信某件事情会发生（事实上其原本并不见得一定会发生），那么这件事情最终真的会发生。<br>希腊神话中就有<span class="exturl" data-url="aHR0cDovL2dvby5nbC80ZDlX" title="http://goo.gl/4d9W">这样的故事<i class="fa fa-external-link"></i></span>：</p>
+<h3 id="自证预言"><a href="#自证预言" class="headerlink" title="自证预言"></a>自证预言</h3><p><a target="_blank" rel="noopener" href="http://goo.gl/iuz03">罗伯特·莫顿</a>教授发现了这种现象，并将其命名为“<a target="_blank" rel="noopener" href="http://goo.gl/RyWB">自证预言</a>”，即如果人们相信某件事情会发生（事实上其原本并不见得一定会发生），那么这件事情最终真的会发生。<br>希腊神话中就有<a target="_blank" rel="noopener" href="http://goo.gl/4d9W">这样的故事</a>：</p>
 <blockquote>
 <p>底比斯国王拉伊奥斯与王后约卡斯塔生下俄狄浦斯之后得到神谕。神谕中说这个孩子终究会弑父娶母。为了躲避厄运，拉伊奥斯刺穿了新生儿的脚踝，令牧人将孩子丢弃在野外等死。</p>
 <p>可是，执行命令的牧人于心不忍，把孩子偷偷送给了柯林斯的国王波吕波斯。波吕波斯很喜欢这个孩子，把他当作亲生孩子抚养。俄狄浦斯长大以后，得知了神谕，也就了解了自己将会弑父娶母的命运。为了避免神谕成真，他便在不知道国王波吕波斯与王后并非自己的亲生父母的情况下，离开了柯林斯，并且发誓永远不再回去。</p>
@@ -427,7 +432,7 @@
 <p>自证预言的运作机理颇有些令人迷惑：好事很少心想事成，坏事往往无中生有。但这也不是不能解释：或许这与人类大脑中根深蒂固的“恐惧情绪”有关——喜悦会使一个人停下行动去享受喜悦，而恐惧却恰恰相反，会引发一个人马上采取行动去避免危险。事实上，这种出于恐惧的决策几乎总是事与愿违。</p>
 <p>自证预言几乎无所不在，它也使因果分析变得更为复杂：自证预言实现的那一瞬间，一个原本并不存在的原因竟然“无中生有”变成了真正的原因。</p>
 <p>这些年我见证过的惊人最甚、范围最广、影响最深的自证预言实现发生在学生群体中：大多数中国学生之所以最终未能掌握英语，其实就是自证预言的实现。</p>
-<p>最近几年，国内考<span class="exturl" data-url="aHR0cDovL2dvby5nbC9UcElNdg==" title="http://goo.gl/TpIMv">托福<i class="fa fa-external-link"></i></span>的中学生渐渐增多。与此同时，出现了一个有趣的现象：中学生的托福平均成绩比大学生高出许多。在国内的大学校园里，托福成绩超过100分就算是高分了，110分以上的少之又少。可是，在国内的中学校园里，托福成绩超过100分不足挂齿，超过110分也不稀罕，甚至连115分以上的成绩都相当常见。</p>
+<p>最近几年，国内考<a target="_blank" rel="noopener" href="http://goo.gl/TpIMv">托福</a>的中学生渐渐增多。与此同时，出现了一个有趣的现象：中学生的托福平均成绩比大学生高出许多。在国内的大学校园里，托福成绩超过100分就算是高分了，110分以上的少之又少。可是，在国内的中学校园里，托福成绩超过100分不足挂齿，超过110分也不稀罕，甚至连115分以上的成绩都相当常见。</p>
 <p>两代学生之间为什么会出现这种惊人的差异？一个比较恰当的解释是，上一代学生实现了自证预言。现在正在国内大学校园里学习的学生，大多从未相信自己可以很好地掌握一门外语。以英语为例，在小学6年、初中3年、高中3年、大学4年，总计16年的时间里，他们被要求掌握约4500个词汇，而这个要求翻译一下就是：</p>
 <blockquote>
 <p>约4500个词汇：即相当于大学英语四级词汇大纲的词汇量总数。</p>
@@ -443,7 +448,7 @@
 <p>注意，是“‘用’英语”，而不是“‘学’英语”。</p>
 </blockquote>
 <h3 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h3><p>分析因果关系，是我们在决定是否接受某个观点之前必做的功课。所谓的思维缜密，其实并非常人想象得那么高不可攀，事实上可能恰恰相反——做到并不难。很多人做不到的原因无非两个：第一，习惯性拒绝思考；第二，不懂得如何思考。而前者往往是由后者长期作用造成的。想做到“思维缜密”其实很容易——从现在开始，在相当长的一段时间里（比如6个月），时时刻刻注意自己的、或被灌输的每一个念头，甄别其中的因果关系，逐一应用以上提到的种种原则。用不了多久，我们就会发现，自己的甄别能力突飞猛进。从我得到的反馈可以看出，实践这个方法的读者常常收获惊喜。其实，那就是重生的感觉。</p>
-<p><img src="images/148_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/148_Image_1.png"></p>
 <h1 id="4-逆命题"><a href="#4-逆命题" class="headerlink" title="4.逆命题"></a>4.逆命题</h1><p>这个话题要从我遇到的一件小事说起。我曾经有一位教GRE课程的同事，他是一个非常自信的人，可偏偏英语发音很差。其实，这本来没什么，发音差对第二语言习得者来说很正常，不丢人，可偏偏他自己很在意这一点。</p>
 <p>有一次，我听到一位学生与他的谈话——</p>
 <blockquote>
@@ -473,7 +478,7 @@
 <p>参见《认知心理学》（<em>Cognitive Psychology: A Student’s Handbook</em>，2000），迈克尔·艾森克（Michael W. Eysenck）、马克·基恩（Mark T. Keane）合著。</p>
 </blockquote>
 <p><strong>反过来不一定成立。</strong></p>
-<p>发生在我身上的另一件事也格外能说明问题——<span class="exturl" data-url="aHR0cDovL2dvby5nbC9SQWhKcA==" title="http://goo.gl/RAhJp">有一天，我在Twitter上随口说了一句<i class="fa fa-external-link"></i></span>：</p>
+<p>发生在我身上的另一件事也格外能说明问题——<a target="_blank" rel="noopener" href="http://goo.gl/RAhJp">有一天，我在Twitter上随口说了一句</a>：</p>
 <blockquote>
 <p>脑残者最好玩的地方在于他们认为别人才是脑残呢。</p>
 </blockquote>
@@ -481,7 +486,7 @@
 <blockquote>
 <p>这很明显将陷入悖论：假如笑来不认为别人是脑残如何得出以上结论；如果认为别人是脑残，根据其理论，他自己才是脑残。</p>
 </blockquote>
-<p>我实在没办法在Twitter那140个字的空间里讲清楚原逆否命题的道理，<span class="exturl" data-url="aHR0cDovL2dvby5nbC9iclhXUA==" title="http://goo.gl/brXWP">只能补充<i class="fa fa-external-link"></i></span>说：</p>
+<p>我实在没办法在Twitter那140个字的空间里讲清楚原逆否命题的道理，<a target="_blank" rel="noopener" href="http://goo.gl/brXWP">只能补充</a>说：</p>
 <blockquote>
 <p>“脑残者最好玩的地方在于他们认为别人才是脑残呢”这句话本身并不意味着“认为别人脑残的人才是脑残”。</p>
 </blockquote>
@@ -550,24 +555,24 @@
 </blockquote>
 <p>举例来说，2000多年以前，如果一个人观察到船出海之后，并不是一下子消失在视野中，而是逐渐变小；更为重要的是，先是船身消失在水平线之下，而后是船帆一点一点地消失……于是，他断定，大地肯定不是平的……它也许是圆的。</p>
 <p>可是，这与当时普遍为人们所接受的“知识”并不相符，甚至完全相反——那时几乎所有的人都认为大地是平的。在这种情况下，当这个人参与讨论，并且提出自己的看法时，就负有沉重的举证责任，而不相信他的人则享有来自假设的恩惠。</p>
-<p>那么到了今天，我们是不是就自动享有来自假设的恩惠了呢？也不一定。因为我们总是可以遇到一些“固执”的人。<span class="exturl" data-url="aHR0cDovL2dvby5nbC90S29t" title="http://goo.gl/tKom">事实上，现在地球上依然有一个社团相信地球是平的。<i class="fa fa-external-link"></i></span></p>
+<p>那么到了今天，我们是不是就自动享有来自假设的恩惠了呢？也不一定。因为我们总是可以遇到一些“固执”的人。<a target="_blank" rel="noopener" href="http://goo.gl/tKom">事实上，现在地球上依然有一个社团相信地球是平的。</a></p>
 <p>当有一方（有意或无意地）拒绝承担举证责任的时候，讨论就没法正常进行下去了。拒绝承担举证责任的方法很简单，连那些不懂举证责任的人都可以自然而然地运用：提出一个观点之后，要求对方进行反证。</p>
-<p>他们的逻辑是：既然你无法证明我是错的，那么我就是对的。这是一种典型的逻辑错误，即“<span class="exturl" data-url="aHR0cDovL2dvby5nbC94ckFGTg==" title="http://goo.gl/xrAFN">诉诸无知<i class="fa fa-external-link"></i></span>”。</p>
+<p>他们的逻辑是：既然你无法证明我是错的，那么我就是对的。这是一种典型的逻辑错误，即“<a target="_blank" rel="noopener" href="http://goo.gl/xrAFN">诉诸无知</a>”。</p>
 <p>这里的逻辑漏洞来自“他的对”与“他的错”其实并非是像“对”与“错”那么简单的“非此即彼”的关系。比如，对任何一个现象来说，错误的解释可能有无数个。即便我们无法证明其中某一个解释是错的，它事实上依然是错的。</p>
 <p>而与此同时，证明肯定论断(positiveclaim)的难度与证明否定论断(negativeclaim)的难度也相差巨大。在多数情况下，证明否定论断要比证明肯定论断难得多。</p>
 <p>比如，相比证明“你欠我10万元”来看，“你没欠我10万元”的举证难度要高出许多——甚至没有办法证明。</p>
 <p>所以，要求对方证明“你没欠我10万元”，如若无法证明，就认定“你欠我10万元”——这是纯粹的无理取闹。</p>
 <p>因此，尽管很多人连“举证责任”这个概念都没听说过，却可以仅凭潜意识就知道其中的难易之分，进而将其运用到狡辩之中。更可怜的是那些已经开始狡辩却并不自知的人——他们已经误入歧途，却以为自己在“上下求索”。</p>
-<h2 id="6-案例局限"><a href="#6-案例局限" class="headerlink" title="6.案例局限"></a>6.案例局限</h2><p>用案例说理的方法，估计源自20世纪80年代中期<span class="exturl" data-url="aHR0cDovL2dvby5nbC9FT0RmTA==" title="http://goo.gl/EODfL">哈佛商学院<i class="fa fa-external-link"></i></span>首创的“<span class="exturl" data-url="aHR0cDovL2dvby5nbC8xWmdEZQ==" title="http://goo.gl/1ZgDe">案例教学法<i class="fa fa-external-link"></i></span>”。</p>
+<h2 id="6-案例局限"><a href="#6-案例局限" class="headerlink" title="6.案例局限"></a>6.案例局限</h2><p>用案例说理的方法，估计源自20世纪80年代中期<a target="_blank" rel="noopener" href="http://goo.gl/EODfL">哈佛商学院</a>首创的“<a target="_blank" rel="noopener" href="http://goo.gl/1ZgDe">案例教学法</a>”。</p>
 <p>在哈佛商学院刚刚起步的时候，教授们就发现根本找不到合适的教材。他们首先想到的解决方案是去采访那些顶尖的商人，详细地记录这些卓越的领导者正在做的事情和做事情的方法，也就是所谓“个案”。经过一番努力和分析，这些教授发现他们不可能拿着这些“个案”照本宣科，因为事实上根本就不存在既定的“标准”来衡量“为什么会成功”、“为什么会失败”。在这种情况下，教授们采取了不同以往的方法来指导学生：让学生们先去认真阅读这些“个案”，然后认真准备课堂讨论，并提出进一步的行动方案。基本上，到今天为止，这种“教学模型”依然还是这样运用的。</p>
 <p>“案例教学法”固然相对先进，但跟其他教学方法一样，它也有自己的局限，很容易陷入一些常见的谬误。可是，很多书籍都把商学院“承认有缺陷但不得不使用”的“案例教学法”当作天经地义的方法，导致各种各样的逻辑错误随处可见。</p>
-<p>其中最为常见的逻辑错误就是“以偏概全”——某种经验在某个人身上应验了，并不意味着该经验在所有人身上都会起作用。比如，不少书籍曾这样用<span class="exturl" data-url="aHR0cDovL2dvby5nbC9RYUt5dg==" title="http://goo.gl/QaKyv">爱迪生<i class="fa fa-external-link"></i></span>举例说理：</p>
+<p>其中最为常见的逻辑错误就是“以偏概全”——某种经验在某个人身上应验了，并不意味着该经验在所有人身上都会起作用。比如，不少书籍曾这样用<a target="_blank" rel="noopener" href="http://goo.gl/QaKyv">爱迪生</a>举例说理：</p>
 <blockquote>
-<p>爱迪生活了84岁，一生的发明有1100多项，对自己成功的原因，他曾这么说：“有些人以为我之所以在许多事情上有成就是因为我有什么‘天才’，这是不正确的。无论哪个头脑清楚的人，如果他肯努力行动，都能像我一样有成就。”爱迪生的名言是：<br>“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9Xc1Nudw==" title="http://goo.gl/WsSnw">天才是1%的灵感，99%的汗水。<i class="fa fa-external-link"></i></span>”</p>
+<p>爱迪生活了84岁，一生的发明有1100多项，对自己成功的原因，他曾这么说：“有些人以为我之所以在许多事情上有成就是因为我有什么‘天才’，这是不正确的。无论哪个头脑清楚的人，如果他肯努力行动，都能像我一样有成就。”爱迪生的名言是：<br>“<a target="_blank" rel="noopener" href="http://goo.gl/WsSnw">天才是1%的灵感，99%的汗水。</a>”</p>
 <p>曾有传言称这句话是断章取义，原话是“天才就是99%的汗水再加1%的灵感，但这1%的灵感远远比99%的汗水重要”，但事实上，爱迪生仅说过“天才是1%的灵感，99%的汗水。”</p>
 </blockquote>
 <p>“努力行动”并不是成功的唯一原因。比如，显而易见、至关紧要，但并不经常被提及的是，爱迪生有幸出生在一个“知识产权保护体系相对完善”的国度。如果再深入追溯的话，爱迪生的巨大成功有一个相当重要的原因——他运气好，有一位伟大的母亲。爱迪生8岁上学，但仅仅读了3个月的书，就被老师斥为“低能儿”而撵出校门——在任何一个地方，闲着没事儿跑到鸡舍用自己的身体孵鸡蛋的小孩儿都可能被大多数老师认为是“低能儿”。从此以后，他的母亲成了他的“家庭教师”。母亲良好的教育方法，使得爱迪生对读书产生了浓厚的兴趣，不仅博览群书，而且一目十行、过目成诵。不妨假设一下，爱迪生若是出生在19世纪末的中国……</p>
-<p>事实上，这个世界上也有另外一些人，采取了与“努力行动”恰恰相反的行为模式，同样获得了成就或者取得了成功，尽管其表现形式有所不同。比如，沃伦·巴菲特买入他认为值得持有的股票后，就只采取一个等同于“不努力、不行动”的策略——等待卖出时机。对像可口可乐公司这样的股票，巴菲特甚至干脆在买入之后不采取任何动作。<span class="exturl" data-url="aHR0cDovL2dvby5nbC80bEFTbw==" title="http://goo.gl/4lASo">莫罕达斯·卡拉姆昌德·甘地<i class="fa fa-external-link"></i></span>的“非暴力、不合作”策略，也与“努力行动”恰好相反。</p>
+<p>事实上，这个世界上也有另外一些人，采取了与“努力行动”恰恰相反的行为模式，同样获得了成就或者取得了成功，尽管其表现形式有所不同。比如，沃伦·巴菲特买入他认为值得持有的股票后，就只采取一个等同于“不努力、不行动”的策略——等待卖出时机。对像可口可乐公司这样的股票，巴菲特甚至干脆在买入之后不采取任何动作。<a target="_blank" rel="noopener" href="http://goo.gl/4lASo">莫罕达斯·卡拉姆昌德·甘地</a>的“非暴力、不合作”策略，也与“努力行动”恰好相反。</p>
 <p>注意，我并不是说“不应该努力行动”——我是一个相信“应当努力”的人。我认为，巴菲特在买入可口可乐股票之后“永远持有”也是需要努力才能坚持的行动，而甘地的“非暴力、不合作”更是需要更多的心智力量才可以实践的行动。</p>
 <p>我要说的是，爱迪生的“案例”只能告诉我们：爱迪生非常努力、非常勤奋、热爱工作、热爱生活。但是，这个“案例”无法证明：一个人只要跟爱迪生一样“非常努力、非常勤奋、热爱工作、热爱生活”，就可以获得与他一样的成就——明显还需要很多其他因素。其实，爱迪生是不是一个特别努力的人，本质上与我们没什么关系，我们该努力还得努力，不应该仅仅因为别人努力或者不努力，我们就放弃努力。</p>
 <p>尽管很多时候我们只能利用案例来说明道理，就像本书第1章第3节里那样。可是，在使用案例说明道理的时候，要时时刻刻注意案例和结论之间的实际逻辑关系，尽量避免以偏概全。</p>
@@ -578,7 +583,7 @@
 <p>参见《围城》，钱钟书著，生活·读书·新知三联书店，2002.5，第233页。</p>
 </blockquote>
 <p>抱怨上司“愚蠢”的人和能够发觉“上司的愚蠢可能有另外的解释”的人，得到的结论和采取的行动往往截然相反。因此，时间在他们接下来的经历中所产生的伴随作用也截然相反。这里，时间再一次选择与心智强大的人做朋友，他们会这样考虑这个问题：</p>
-<p><img src="images/160_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/160_Image_1.png"></p>
 <p>仔细观察一下就会发现，那些不停抱怨“上司的愚蠢”的人基本上有一个共同点：他们不过是把“上司很愚蠢”作为自己偷懒的借口。他们并不清楚自己的可笑与可悲：既然上司那么“愚蠢”，自己又为什么要用宝贵生命中的大部分时间为这个“愚蠢”的上司打工？那些少数能够提出建设性意见的人是不会抱怨“上司很愚蠢”的，他们要么想办法帮助上司解决问题，要么在爱莫能助的时候自行离开。</p>
 <p>实际上，所谓的“情商”，朴素地从根源上来看，还是思考能力问题。举个例子，所谓的“积极心理学”主张“凡事要从积极的一面去理解”。事实上，这种观点失之偏颇。有些结论有对立的论据，有些现象有对立的解释。许多数人意识不到对立论证的存在，只不过是因为心智未被开启，不懂得运用恰当的思考工具而已。一旦意识到对立论证的存在，应该“哪一个更合理、更现实就接受哪一个”，而非“哪一个更积极就接受哪一个”，因为后者只是自我欺骗而已。积极的并不总是好的，哪一个极端理想主义者（以及他们的想法、理念）不是积极的呢？</p>
 <h2 id="8-张冠李戴"><a href="#8-张冠李戴" class="headerlink" title="8.张冠李戴"></a>8.张冠李戴</h2><p>有时候，论点和论据之间尽管全无逻辑联系，却可以用一种“显然合理”的姿态绑在一起——好像还有那么一批人热衷于如此操作，因为他们发现这样张冠李戴、胡搅蛮缠竟然非常奏效。例如下面这个令人哭笑不得却流传颇广的故事：</p>
@@ -593,14 +598,14 @@
 <p>要命的是这种混乱的逻辑竟然真的可以带来理解上的惊喜。于是，无数人不由自主、不加分辨地将其接受。可是，愚蠢地接受正确的结论有什么用呢？这确实是一个意味深长的故事，也确实可以得出很多有趣、有益的结论。但是，拜托，能不能先做一个有逻辑能力的人再说呢？</p>
 <p>另一个关于“态度改变一切”的例子也给我留下了深刻印象。我知道也相信“有些时候，仅仅态度上的改变真的可以带来不同的结果”。然而，我认为用以下的逻辑让我接受，或者让任何人接受，都是行不通的——</p>
 <blockquote>
-<p>将字母A到Z分别编上1到26的分数（A=1,B=2,…,Z=26），然后比较不同单词的分值：</p>
+<p>将字母A到Z分别编上1到26的分数（A&#x3D;1,B&#x3D;2,…,Z&#x3D;26），然后比较不同单词的分值：</p>
 <p>▷Knowledge（知识）得到96分</p>
-<p>（11+14+15+23+12+5+4+7+5=96）；</p>
+<p>（11+14+15+23+12+5+4+7+5&#x3D;96）；</p>
 <p>▷Hardwork（努力）也只得到98分</p>
-<p>（8+1+18+4+23+15+18+11=98）；</p>
+<p>（8+1+18+4+23+15+18+11&#x3D;98）；</p>
 <p>▷Attitude（态度）才能左右你生命的全部，</p>
 <p>因为它能得到100分</p>
-<p>（1+20+20+9+20+21+4+5=100）——满分。</p>
+<p>（1+20+20+9+20+21+4+5&#x3D;100）——满分。</p>
 <p>得出结论：“态度改变一切”。</p>
 </blockquote>
 <p>拜托，讲点逻辑好不好？事实上，用这种方法计算，结果等于100的单词多的是：</p>
@@ -616,7 +621,7 @@
 <p>▷Frisson（颤抖）</p>
 <p>▷Impotence（阳痿）</p>
 <p>▷Inflation（通货膨胀）</p>
-<p>▷Pussy（小猫/阴户）</p>
+<p>▷Pussy（小猫&#x2F;阴户）</p>
 <p>▷Socialism（社会主义）</p>
 <p>▷Status（身份、地位）</p>
 <p>▷Stress（压力）</p>
@@ -642,7 +647,7 @@
 <p>举一个常见的例子。每个人都渴望成功。基于某种原因，所有被认为成功的人也都乐于分享他们成功的经验。当那些衣着光鲜的人站在台上侃侃而谈的时候，哪怕他们事实上相貌平平，也会让听众觉得光彩照人。他们说的每句话、每个词，甚至每个字，都仿佛饱含着无数的深意，掷地有声、字字珠玑。台下的人，尽管脑子里浮想联翩，但还是有意挣扎着聚精会神，恨不得把每个字都记下来回去“反刍”。</p>
 <p>可是，听众应该有自己的智慧。只有了解了沟通的基本原理，才能不至沦落到“人家说什么就信什么”的境地。一方面，我们倾听任何人讲话的时候，都不应该带着防备、质疑的心态，那样可能会让我们遗漏重要的信息，因为心态会成为有色眼镜，使得我们只能收到过滤之后的信息。但另一方面，我们最终若是对所获得的全部信息不加分析、不加思考地全盘接受，也同样是危险的、有害的。</p>
 <p>首先，成功者其实没有必要、没有义务，也往往没有足够的时间去讲述所有的细节。相信我，如果仅仅用财富、权力、地位来衡量成功（即世俗意义上的成功），那么所有的成功背后都有数不尽的磨难，同时，也往往充斥着大量不可告人的细节。比如，国内某大企业的老板肯定不会对所有人说他在受到各个方面的巨大压力后才做出某些决定。追求巨大财富的人是如此，追求巨大权力和至高无上地位的人更是如此。</p>
-<p>在某些事情上，每个人都应该有沉默权。那些正在分享所谓“成功经验”的人，也应该享有这样的权利。就好像美国警察经常说的那样：“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9UejR5Yg==" title="http://goo.gl/Tz4yb">你有权保持沉默。你所说的一切都将作为呈堂证供。<i class="fa fa-external-link"></i></span>”只要不是在特殊的极端情况下，任何人都没有权利要求其他人讲述事情的全部细节。但是，如果某个人把他们说的当作全部，把他们没说的当作没有，那么这个人的智商就跟寓言中那个掩耳盗铃的家伙属于同一个水平了。</p>
+<p>在某些事情上，每个人都应该有沉默权。那些正在分享所谓“成功经验”的人，也应该享有这样的权利。就好像美国警察经常说的那样：“<a target="_blank" rel="noopener" href="http://goo.gl/Tz4yb">你有权保持沉默。你所说的一切都将作为呈堂证供。</a>”只要不是在特殊的极端情况下，任何人都没有权利要求其他人讲述事情的全部细节。但是，如果某个人把他们说的当作全部，把他们没说的当作没有，那么这个人的智商就跟寓言中那个掩耳盗铃的家伙属于同一个水平了。</p>
 <p>其次，几乎所有的成功者，在讲述自己成功经历的时候，都会有意无意地夸大自己为成功所付出的代价，夸大曾经面临和战胜的困境，夸大自己最终成功的难度。他们不是故意的，只是因为他们也是人，他们和所有的普通人一样，都有不同程度的虚荣心需要获得满足。他们现在的成功是已经确定的了，所以，这成功荣耀的程度就取决于其难度，即：起点条件越差，成功显示出的难度就越高；难度越高，获得的掌声就越多，被其他人认可的程度就越强烈。最终的目的，就是让尽可能多的人对他们佩服得五体投地。</p>
 <p>他们这么做，还有一个潜在的原因：保护自己。每个获得巨大成功的人，最为紧迫的任务就是保护自己的既得利益。这跟下棋没什么区别，不仅要不断地“进攻”，还要稳固地“防守”。他们如此夸大自己为成功所付出的代价，想表达的潜在含义是：要知道，成功可不是说来就来的，是需要付出很大代价的，你还是好好想想吧。这是另外一种形式的“恐吓”，和“欲练神功，必先自宫”的警告在本质上没有什么区别。</p>
 <p>他们这么做的原因，还有来自观众或者听众的支持。大多数人喜欢听成功者讲述他们的艰苦经历——越艰苦越好，越“苦大仇深”越喜闻乐见。绝大多数人的一生都是平平淡淡的，甚至包括那些成功者中的很大一部分——如果我没猜错的话。电影之所以精彩，有两个原因：首先是艺术加工，其次是压缩时间——把一生的故事用一两个小时讲出来，不波澜起伏、惊险刺激才怪。然而，真实的生活却不可能天天波澜壮阔、起起落落、惊天动地。事实上，没有谁的心脏可以承受得了这样的生活。</p>
@@ -666,10 +671,10 @@
 <h2 id="10-克服恐惧"><a href="#10-克服恐惧" class="headerlink" title="10.克服恐惧"></a>10.克服恐惧</h2><p>“道理都明白，可就做不到”也许是无数人在生命中无数次遭遇的尴尬。日常生活中，那些原本是讨论者，后来却变成了为争而争的争辩者的人，常常并非故意。他们只是像醒过来后最终还是要咬农夫的蛇一样，展现出了他们难移的本性而已。</p>
 <p>人性中究竟有什么东西如此“邪恶”（这里并非贬义，只表示负面），如此顽固，如此普遍，如此让我们无可奈何呢？答案很简单——恐惧。恐惧又会带来另一个更有杀伤力的品性——懦弱。</p>
 <p>思考训练书籍里总是提到阻碍人们正确思考的诸多障碍，比如我的更好(Mine-is-better)、死要面子(Face-saving)、拒绝改变(Resistance to Change)、顺从多数(Conformity)、简单粗暴的分类(Stereotyping)、自我欺骗(Self-Deception)……所有这些最终都可以归结于人性中根深蒂固的恐惧以及恐惧带来的懦弱。</p>
-<p>人们总是喜欢用善恶区分一切，但这其实是一件很无聊的事情，没有什么实际意义。更有意义的区分是“强”与“弱”。在很多时候，所谓的善良，只不过是懦弱的表现。人们说<span class="exturl" data-url="aHR0cDovL2dvby5nbC9FOHBPNg==" title="http://goo.gl/E8pO6">高耀洁<i class="fa fa-external-link"></i></span>很善良，肯帮助那些“艾滋病村”村民，我却宁愿说，高耀洁老奶奶是个很坚强的人，因为她的坚强，使得她有真正善良的资本。有人说那些“赚了黑心钱”的人捐出大量金钱给慈善机构是伪善，我却宁愿说，不得不承认这样的人实际上也确实很“强”，于是他们有资本做出“伪善”的事情。“强”与“弱”才是自然界中真正存在的本质，“善”与“恶”往往只是弱者一厢情愿的定义。</p>
+<p>人们总是喜欢用善恶区分一切，但这其实是一件很无聊的事情，没有什么实际意义。更有意义的区分是“强”与“弱”。在很多时候，所谓的善良，只不过是懦弱的表现。人们说<a target="_blank" rel="noopener" href="http://goo.gl/E8pO6">高耀洁</a>很善良，肯帮助那些“艾滋病村”村民，我却宁愿说，高耀洁老奶奶是个很坚强的人，因为她的坚强，使得她有真正善良的资本。有人说那些“赚了黑心钱”的人捐出大量金钱给慈善机构是伪善，我却宁愿说，不得不承认这样的人实际上也确实很“强”，于是他们有资本做出“伪善”的事情。“强”与“弱”才是自然界中真正存在的本质，“善”与“恶”往往只是弱者一厢情愿的定义。</p>
 <p>人类作为注定会老死的物种之一，天生就充满了恐惧。因为害怕自己的死亡，所以人们宁愿相信存在某个叫做天堂的地方；因为害怕失去亲人的痛苦，所以人们宁愿相信转世投胎、轮回再生；因为害怕强者无疆而又不能面对自己的懦弱与无能，所以人们宁愿相信“恶有恶报、善有善报”。成功者害怕自己的既得利益受到损害，于是在“分享”成功经验时着了魔一样地夸大自己遇到的各种障碍，同时却对起着决定性作用的“运气”绝口不提；碌碌无为者如饥似渴地享受成功者的“分享”，在听到成功者遇到难以逾越的困难九死一生的时候潜意识里暗暗欢喜——原来我没成功是有原因的啊！</p>
 <p>小时候我很奇怪为什么《圣经》里反复提到“七宗罪”（贪婪、淫欲、饕餮、嫉妒、懒惰、傲慢、暴怒），却绝口不提人生最大的敌人“恐惧”，以及“恐惧”这个恶魔的小鬼“懦弱”？那根深蒂固的恐惧可是一切“恶”的根源，那懦弱才是“原罪”啊！后来我明白了，宗教最需要的实际上是“恐惧”。为了让人们向往天堂，便设计了一个令人生畏的地狱。没有令人恐惧的地狱存在，天堂又如何令人向往？</p>
-<p><img src="images/171_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/171_Image_1.png"></p>
 <p>人人都有弱点，因为人人都有恐惧。恐惧需要克服，勇气需要培养。事实上，“勇气需要培养”这句话里面的“培养”不如换成一个更朴素的词——积累。勇气与智慧一样，是依靠积累获得的。当一个人还只有一点点勇气的时候，就期望他可以“除暴安良”、“替天行道”、“匡扶正义”是非常幼稚且不现实的想法。一个人的强与弱，实际上就相当于他的勇气减去他的恐惧之后的分值——如果是正数，那么他是强的；如果是负数，那么他是弱的。所有人的起点都是负数。但凡人类，都要经过很多的挣扎才能使这个算式的结果变成正数。并且无论是谁、无论这个人有多强，都不可能完全消除恐惧。勇气可能等于零，恐惧却永远大于零。</p>
 <p>古人说，人贵自知。摆脱“自以为是”陷阱的一个重要前提就是正视自己的恐惧，因为恐惧永远存在。现今的自然界中，绝少有动物以人为主食，但还是经常出现人被其他动物咬伤或吃掉的事情，这主要是因为那些动物被惊着了、害怕了，才会主动出击。同理，那些突然放弃讨论，转而“变”得不理性的人，只不过是因为在那一瞬间让恐惧占了上风，而勇气消耗殆尽。不要以为自己拥有无比的勇气，不要以为自己没有恐惧，总有那么一个时刻，我们的勇气不能抵御我们的恐惧。所以，我们有什么理由不能理解别人的恐惧呢？</p>
 <h2 id="11-辅助工具"><a href="#11-辅助工具" class="headerlink" title="11.辅助工具"></a>11.辅助工具</h2><p>尽管我们使用语言表达我们的思维，可是，思考和表达并不总是一前一后的过程。有些时候，我们的思维会因我们所使用的语言（表达手段之一）而受到各种各样的影响。恰当而又正确地使用语言，可以帮助修复思维漏洞。一旦明白个中道理，我们就会发现，语言就是一个便宜（甚至免费）而又有效的辅助工具。<br>在我的成长过程中，父亲常常帮助我纠正不良的语言习惯。比如，有一次，他看到七八岁的我指责别人说脏话，就告诉我：“其实有时候有些话‘话糙理不糙’……其实不说脏话的人不一定不脏；偶尔说点脏话有助心理健康。”这事我就不多作解释了，相信读者很容易明白这是多么真实而又健康的教育。</p>
@@ -755,190 +760,84 @@
     
     
     
-        
 
-<div>
-<ul class="post-copyright">
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
   <li class="post-copyright-author">
-    <strong>本文作者： </strong>Spring&Friends
+      <strong>本文作者： </strong>Spring&Friends
   </li>
   <li class="post-copyright-link">
-    <strong>本文链接：</strong>
-    <a href="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/" title="No.0006【读书】第五章：思考">https://springzhc.github.io/2020/07/07/No-0006【读书】第五章-思考/</a>
+      <strong>本文链接：</strong>
+      <a href="https://springzhc.github.io/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/" title="No.0006【读书】第五章：思考">https://springzhc.github.io/2020/07/07/No-0006【读书】第五章-思考/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <span class="exturl" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><i class="fa fa-fw fa-creative-commons"></i>BY-NC-SA</span> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <span class="exturl" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</span> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
 
-
-      <footer class="post-footer">
-          
           <div class="post-tags">
               <a href="/tags/%E8%BD%AC%E8%BD%BD/" rel="tag"><i class="fa fa-tag"></i> 转载</a>
           </div>
 
         
 
-
-        
-    <div class="post-nav">
-      <div class="post-nav-item">
-    <a href="/2020/07/07/No-0008%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%83%E7%AB%A0-%E5%BA%94%E7%94%A8/" rel="prev" title="No.0008【读书】第七章：应用">
-      <i class="fa fa-chevron-left"></i> No.0008【读书】第七章：应用
-    </a></div>
-      <div class="post-nav-item">
-    <a href="/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/" rel="next" title="No.0004【读书】第三章：管理">
-      No.0004【读书】第三章：管理 <i class="fa fa-chevron-right"></i>
-    </a></div>
-    </div>
-      </footer>
-    
-  </article>
-  
-  
-  
-
-  </div>
-
-
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2020/07/07/No-0008%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%83%E7%AB%A0-%E5%BA%94%E7%94%A8/" rel="prev" title="No.0008【读书】第七章：应用">
+                  <i class="fa fa-angle-left"></i> No.0008【读书】第七章：应用
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/2020/07/07/No-0007%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%BA%A4%E6%B5%81/" rel="next" title="No.0007【读书】第六章：交流">
+                  No.0007【读书】第六章：交流 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
           </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let activeClass = CONFIG.comments.activeClass;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          文章目录
-        </li>
-        <li class="sidebar-nav-overview">
-          站点概览
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
-          <div class="post-toc motion-element"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#第五章：思考"><span class="nav-number">1.</span> <span class="nav-text">第五章：思考</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-勤于思考"><span class="nav-number">1.1.</span> <span class="nav-text">1.勤于思考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-思维陷阱"><span class="nav-number">1.2.</span> <span class="nav-text">2.思维陷阱</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#概念不清"><span class="nav-number">1.2.1.</span> <span class="nav-text">概念不清</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#拒绝接受不确定性"><span class="nav-number">1.2.2.</span> <span class="nav-text">拒绝接受不确定性</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-因果关系"><span class="nav-number">1.3.</span> <span class="nav-text">3.因果关系</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#基础"><span class="nav-number">1.3.1.</span> <span class="nav-text">基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#双盲测试"><span class="nav-number">1.3.2.</span> <span class="nav-text">双盲测试</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#自证预言"><span class="nav-number">1.3.3.</span> <span class="nav-text">自证预言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#小结"><span class="nav-number">1.3.4.</span> <span class="nav-text">小结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#4-逆命题"><span class="nav-number">2.</span> <span class="nav-text">4.逆命题</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#5-举证责任"><span class="nav-number">2.1.</span> <span class="nav-text">5.举证责任</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#6-案例局限"><span class="nav-number">2.2.</span> <span class="nav-text">6.案例局限</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#7-对立论证"><span class="nav-number">2.3.</span> <span class="nav-text">7.对立论证</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#8-张冠李戴"><span class="nav-number">2.4.</span> <span class="nav-text">8.张冠李戴</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#9-感悟与道理"><span class="nav-number">2.5.</span> <span class="nav-text">9.感悟与道理</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#10-克服恐惧"><span class="nav-number">2.6.</span> <span class="nav-text">10.克服恐惧</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#11-辅助工具"><span class="nav-number">2.7.</span> <span class="nav-text">11.辅助工具</span></a></li></ol></li></ol></div>
-      </div>
-      <!--/noindex-->
-
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-    <img class="site-author-image" itemprop="image" alt="Spring&Friends"
-      src="/uploads/logo.png">
-  <p class="site-author-name" itemprop="name">Spring&Friends</p>
-  <div class="site-description" itemprop="description">博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。</div>
+    </footer>
+  </article>
 </div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
-        
-          <span class="site-state-item-count">11</span>
-          <span class="site-state-item-name">日志</span>
-        </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-            <a href="/categories/">
-          
-        <span class="site-state-item-count">4</span>
-        <span class="site-state-item-name">分类</span></a>
-      </div>
-      <div class="site-state-item site-state-tags">
-            <a href="/tags/">
-          
-        <span class="site-state-item-count">2</span>
-        <span class="site-state-item-name">标签</span></a>
-      </div>
-  </nav>
+
+
+
+
+
+
 </div>
-  <div class="links-of-author motion-element">
-      <span class="links-of-author-item">
-        <span class="exturl" data-url="aHR0cHM6Ly9naXRodWIuY29tL1NwcmluZ3poYw==" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;Springzhc"><i class="fa fa-fw fa-github"></i>GitHub</span>
-      </span>
-      <span class="links-of-author-item">
-        <span class="exturl" data-url="bWFpbHRvOnNwcmluZ3poY0BpY2xvdWQuY29t" title="E-Mail → mailto:springzhc@icloud.com"><i class="fa fa-fw fa-envelope"></i>E-Mail</span>
-      </span>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="beian"><span class="exturl" data-url="aHR0cHM6Ly9iZWlhbi5taWl0Lmdvdi5jbg==">null </span>
   </div>
-  <div class="cc-license motion-element" itemprop="license">
-    <span class="exturl cc-opacity" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><img src="/images/cc-by-nc-sa.svg" alt="Creative Commons"></span>
+  <div class="copyright">
+    &copy; 2019 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="registered"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Spring&Friends</span>
   </div>
-
-
-
-      </div>
-
-    </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
-
-
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-  <div class="beian"><span class="exturl" data-url="aHR0cDovL3d3dy5iZWlhbi5taWl0Lmdvdi5jbg==">null </span>
-  </div>
-
-<div class="copyright">
-  
-  &copy; 2019 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-registered"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Spring&Friends</span>
-    <span class="post-meta-divider">|</span>
+<div class="wordcount">
+  <span class="post-meta-item">
     <span class="post-meta-item-icon">
-      <i class="fa fa-area-chart"></i>
+      <i class="fa fa-chart-line"></i>
     </span>
     <span title="站点总字数">183k</span>
-    <span class="post-meta-divider">|</span>
+  </span>
+  <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
     <span title="站点阅读时长">2:46</span>
+  </span>
 </div>
-
-        
 <div class="busuanzi-count">
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <span class="post-meta-item" id="busuanzi_container_site_uv" style="display: none;">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
       <span class="post-meta-item-icon">
         <i class="fa fa-user"></i>
       </span>
@@ -946,8 +845,7 @@
         <span id="busuanzi_value_site_uv"></span>
       </span>
     </span>
-    <span class="post-meta-divider">|</span>
-    <span class="post-meta-item" id="busuanzi_container_site_pv" style="display: none;">
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
       <span class="post-meta-item-icon">
         <i class="fa fa-eye"></i>
       </span>
@@ -956,74 +854,39 @@
       </span>
     </span>
 </div>
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
+  <div class="powered-by">由 <span class="exturl" data-url="aHR0cHM6Ly9oZXhvLmlv">Hexo</span> & <span class="exturl" data-url="aHR0cHM6Ly90aGVtZS1uZXh0LmpzLm9yZw==">NexT.Gemini</span> 强力驱动
   </div>
 
-  
-  <script size="300" alpha="0.6" zIndex="-1" src="/lib/canvas-ribbon/canvas-ribbon.js"></script>
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/pisces.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-
-
+    </div>
+  </footer>
 
   
-  <script>
-    (function(){
-      var bp = document.createElement('script');
-      var curProtocol = window.location.protocol.split(':')[0];
-      bp.src = (curProtocol === 'https') ? 'https://zz.bdstatic.com/linksubmit/push.js' : 'http://push.zhanzhang.baidu.com/push.js';
-      var s = document.getElementsByTagName("script")[0];
-      s.parentNode.insertBefore(bp, s);
-    })();
-  </script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
 
 
-
-
-  
-<script src="/js/local-search.js"></script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-
-<script>
+        <style>
+            [bg-lazy] {
+                background-image: none !important;
+                background-color: #eee !important;
+            }
+        </style>
+        <script>
             window.imageLazyLoadSetting = {
                 isSPA: false,
+                preloadRatio: 1,
                 processImages: null,
             };
-        </script><script>window.addEventListener("load",function(){var t=/\.(gif|jpg|jpeg|tiff|png)$/i,r=/^data:image\/[a-z]+;base64,/;Array.prototype.slice.call(document.querySelectorAll("img[data-original]")).forEach(function(a){var e=a.parentNode;"A"===e.tagName&&(e.href.match(t)||e.href.match(r))&&(e.href=a.dataset.original)})});</script><script>!function(n){n.imageLazyLoadSetting.processImages=o;var i=n.imageLazyLoadSetting.isSPA,r=Array.prototype.slice.call(document.querySelectorAll("img[data-original]"));function o(){i&&(r=Array.prototype.slice.call(document.querySelectorAll("img[data-original]")));for(var t,e,a=0;a<r.length;a++)t=r[a],e=void 0,0<=(e=t.getBoundingClientRect()).bottom&&0<=e.left&&e.top<=(n.innerHeight||document.documentElement.clientHeight)&&function(){var t,e,n,i,o=r[a];t=o,e=function(){r=r.filter(function(t){return o!==t})},n=new Image,i=t.getAttribute("data-original"),n.onload=function(){t.src=i,e&&e()},n.src=i}()}o(),n.addEventListener("scroll",function(){var t,e;t=o,e=n,clearTimeout(t.tId),t.tId=setTimeout(function(){t.call(e)},500)})}(this);</script></body>
+        </script><script>window.addEventListener("load",function(){var t=/\.(gif|jpg|jpeg|tiff|png)$/i,r=/^data:image\/[a-z\d\-\.\+]+;base64,/;Array.prototype.slice.call(document.querySelectorAll("img[data-original]")).forEach(function(a){var e=a.parentNode;"A"===e.tagName&&(t.test(e.href)||r.test(e.href))&&(e.href=a.dataset.original)})});</script><script>(r=>{r.imageLazyLoadSetting.processImages=t;var a=r.imageLazyLoadSetting.isSPA,o=r.imageLazyLoadSetting.preloadRatio||1,d=i();function i(){var t=Array.prototype.slice.call(document.querySelectorAll("img[data-original]")),e=Array.prototype.slice.call(document.querySelectorAll("[bg-lazy]"));return t.concat(e)}function t(t){(a||t)&&(d=i());for(var e,n=0;n<d.length;n++)0<=(e=(e=d[n]).getBoundingClientRect()).bottom&&0<=e.left&&e.top<=(r.innerHeight*o||document.documentElement.clientHeight*o)&&(()=>{var t,e,a,o,i=d[n];e=function(){d=d.filter(function(t){return i!==t}),r.imageLazyLoadSetting.onImageLoaded&&r.imageLazyLoadSetting.onImageLoaded(i)},(t=i).dataset.loaded||(t.hasAttribute("bg-lazy")?(t.removeAttribute("bg-lazy"),e&&e()):(a=new Image,o=t.getAttribute("data-original"),a.onload=function(){t.src=o,t.removeAttribute("data-original"),t.setAttribute("data-loaded",!0),e&&e()},a.onerror=function(){t.removeAttribute("data-original"),t.setAttribute("data-loaded",!1),t.src=o},t.src!==o&&(a.src=o)))})()}function e(){clearTimeout(t.tId),t.tId=setTimeout(t,500)}t(),document.addEventListener("scroll",e),r.addEventListener("resize",e),r.addEventListener("orientationchange",e)})(this);</script></body>
 </html>

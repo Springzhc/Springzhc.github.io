@@ -2,298 +2,306 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 4.2.1">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+
   <link rel="apple-touch-icon" sizes="180x180" href="/uploads/logo.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/uploads/logo.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/uploads/logo.png">
   <link rel="mask-icon" href="/uploads/logo.png" color="#222">
-  <meta http-equiv="Cache-Control" content="no-transform">
-  <meta http-equiv="Cache-Control" content="no-siteapp">
 
 <link rel="stylesheet" href="/css/main.css">
 
 
-<link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css">
-  <link rel="stylesheet" href="/lib/pace/pace-theme-flash.min.css">
-  <script src="/lib/pace/pace.min.js"></script>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pace/1.2.4/themes/blue/pace-theme-flash.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pace/1.2.4/pace.min.js" integrity="sha256-gqd7YTjg/BtfqWSwsJOvndl0Bxc8gFImLEkXQT8+qj0=" crossorigin="anonymous" defer></script>
 
-<script id="hexo-configurations">
-  var NexT = window.NexT || {};
-  var CONFIG = {
-    hostname: new URL('https://springzhc.github.io').hostname,
-    root: '/',
-    scheme: 'Gemini',
-    version: '7.7.0',
-    exturl: true,
-    sidebar: {"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},
-    copycode: {"enable":true,"show_result":true,"style":null},
-    back2top: {"scrollpercent":true,"enable":true,"sidebar":false},
-    bookmark: {"enable":false,"color":"#222","save":"auto"},
-    fancybox: false,
-    mediumzoom: false,
-    lazyload: false,
-    pangu: false,
-    comments: {"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},
-    algolia: {
-      appID: '',
-      apiKey: '',
-      indexName: '',
-      hits: {"per_page":10},
-      labels: {"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}
-    },
-    localsearch: {"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},
-    path: 'search.xml',
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}
-  };
-</script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"springzhc.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.1","exturl":true,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12,"onmobile":false},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null,"show_result":true},"fold":{"enable":false,"height":500},"language":false,"highlight_theme":"night"},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
-  <meta name="description" content="第三章：管理1.估算时间错误估算任务所需时间，是最常见，也是最致命的错误。在时间领域有一个与墨菲定律同源、但貌似悖论的侯世达法则值得牢记：  完成一个任务实际花费的时间总会超过计划花费的时间，就算制定计划的时候考虑到本法则，也不能避免这种情况的发生。  为什么完成任务实际花费的时间总会超过预期呢？先来看看生活中执行任务的真实情况。  每个学英语的人都遇到过几乎一模一样的尴尬——什么时候是个头啊？！">
+    <meta name="description" content="第三章：管理1.估算时间错误估算任务所需时间，是最常见，也是最致命的错误。在时间领域有一个与墨菲定律同源、但貌似悖论的侯世达法则值得牢记：  完成一个任务实际花费的时间总会超过计划花费的时间，就算制定计划的时候考虑到本法则，也不能避免这种情况的发生。  为什么完成任务实际花费的时间总会超过预期呢？先来看看生活中执行任务的真实情况。  每个学英语的人都遇到过几乎一模一样的尴尬——什么时候是个头啊？！">
 <meta property="og:type" content="article">
 <meta property="og:title" content="No.0004【读书】第三章：管理">
 <meta property="og:url" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/index.html">
 <meta property="og:site_name" content="夜雨无眠">
 <meta property="og:description" content="第三章：管理1.估算时间错误估算任务所需时间，是最常见，也是最致命的错误。在时间领域有一个与墨菲定律同源、但貌似悖论的侯世达法则值得牢记：  完成一个任务实际花费的时间总会超过计划花费的时间，就算制定计划的时候考虑到本法则，也不能避免这种情况的发生。  为什么完成任务实际花费的时间总会超过预期呢？先来看看生活中执行任务的真实情况。  每个学英语的人都遇到过几乎一模一样的尴尬——什么时候是个头啊？！">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/046_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/056_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/068_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/069_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/075_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/076_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/080_Image_1.png">
-<meta property="og:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/099_Image_1.png">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
+<meta property="og:image" content="https://springzhc.github.io/uploads/loading.gif">
 <meta property="article:published_time" content="2020-07-06T16:00:00.000Z">
-<meta property="article:modified_time" content="2020-07-07T13:29:19.149Z">
+<meta property="article:modified_time" content="2020-07-07T13:29:19.000Z">
 <meta property="article:author" content="Spring&amp;Friends">
 <meta property="article:tag" content="转载">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/images/046_Image_1.png">
+<meta name="twitter:image" content="https://springzhc.github.io/uploads/loading.gif">
+
 
 <link rel="canonical" href="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/">
 
 
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome: false,
-    isPost: true
-  };
-</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/","path":"2020/07/07/No-0004【读书】第三章-管理/","title":"No.0004【读书】第三章：管理"}</script>
 
-  <title>No.0004【读书】第三章：管理 | 夜雨无眠</title>
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>No.0004【读书】第三章：管理 | 夜雨无眠</title>
   
 
+
+
+
+
+
+
+
+  
+  <script size="300" alpha="0.6" zIndex="-1" src="https://cdnjs.cloudflare.com/ajax/libs/ribbon.js/1.0.2/ribbon.min.js" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+  <script src="/js/third-party/pace.js" defer></script>
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
 
 
   <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
 
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-meta custom-logo">
-
-    <div>
-      <a href="/" class="brand" rel="start">
-        <span class="logo-line-before"><i></i></span>
-        <span class="site-title">夜雨无眠</span>
-        <span class="logo-line-after"><i></i></span>
-      </a>
-    </div>
-        <h1 class="site-subtitle" itemprop="description">/厚积薄发/众志成城/</h1>
-      
-      <a>
-        <img class="custom-logo-image" src="/uploads/avatar.png" alt="夜雨无眠">
-      </a>
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">夜雨无眠</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">厚积薄发，众志成城。</p>
+      <img class="custom-logo-image" src="/uploads/avatar.png" alt="夜雨无眠">
+  </div>
+
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
 
+
 <nav class="site-nav">
-  
-  <ul id="menu" class="menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-fw fa-home"></i>首页</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-fw fa-archive"></i>归档<span class="badge">11</span></a>
-
-  </li>
-        <li class="menu-item menu-item-tags">
-
-    <a href="/tags/" rel="section"><i class="fa fa-fw fa-tags"></i>标签<span class="badge">2</span></a>
-
-  </li>
-        <li class="menu-item menu-item-categories">
-
-    <a href="/categories/" rel="section"><i class="fa fa-fw fa-th"></i>分类<span class="badge">4</span></a>
-
-  </li>
-        <li class="menu-item menu-item-about">
-
-    <a href="/about/" rel="section"><i class="fa fa-fw fa-user"></i>关于</a>
-
-  </li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="home fa-fw"></i>首页</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="archive fa-fw"></i>归档<span class="badge">11</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="tags fa-fw"></i>标签<span class="badge">2</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="th fa-fw"></i>分类<span class="badge">4</span></a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="user fa-fw"></i>关于</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
         </a>
       </li>
   </ul>
-
 </nav>
-  <div class="site-search">
+
+
+
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
     <div class="popup search-popup">
-    <div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container">
-    <input autocomplete="off" autocorrect="off" autocapitalize="none"
-           placeholder="搜索..." spellcheck="false"
-           type="text" id="search-input">
-  </div>
-  <span class="popup-btn-close">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div id="search-result"></div>
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div></template>
 
-</div>
-<div class="search-pop-overlay"></div>
+</header>
+        
+  
+  <aside class="sidebar">
 
-  </div>
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0%EF%BC%9A%E7%AE%A1%E7%90%86"><span class="nav-number">1.</span> <span class="nav-text">第三章：管理</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BC%B0%E7%AE%97%E6%97%B6%E9%97%B4"><span class="nav-number">1.1.</span> <span class="nav-text">1.估算时间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-%E5%8F%8A%E6%97%B6%E8%A1%8C%E5%8A%A8"><span class="nav-number">1.2.</span> <span class="nav-text">2.及时行动</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-%E7%9B%B4%E9%9D%A2%E5%9B%B0%E9%9A%BE"><span class="nav-number">1.3.</span> <span class="nav-text">3.直面困难</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#4-%E5%85%B3%E6%B3%A8%E6%AD%A5%E9%AA%A4"><span class="nav-number">1.4.</span> <span class="nav-text">4. 关注步骤</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#5-%E5%B9%B6%E8%A1%8C%E4%B8%B2%E8%A1%8C"><span class="nav-number">1.5.</span> <span class="nav-text">5.并行串行</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#6-%E6%84%9F%E7%9F%A5%E6%97%B6%E9%97%B4"><span class="nav-number">1.6.</span> <span class="nav-text">6.感知时间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#7-%E8%AE%B0%E5%BD%95%E5%BC%80%E9%94%80"><span class="nav-number">1.7.</span> <span class="nav-text">7.记录开销</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E7%BB%84%E7%BB%83%E4%B9%A0"><span class="nav-number">1.7.1.</span> <span class="nav-text">第一组练习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%BB%84%E7%BB%83%E4%B9%A0"><span class="nav-number">1.7.2.</span> <span class="nav-text">第二组练习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AC%AC%E4%B8%89%E7%BB%84%E7%BB%83%E4%B9%A0"><span class="nav-number">1.7.3.</span> <span class="nav-text">第三组练习</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#8-%E5%88%B6%E8%AE%A2%E9%A2%84%E7%AE%97"><span class="nav-number">1.8.</span> <span class="nav-text">8.制订预算</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#9-%E8%AE%A1%E5%88%92"><span class="nav-number">1.9.</span> <span class="nav-text">9.计划</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AE%A1%E5%88%92%E6%88%90%E5%8A%9F%E7%9A%84%E5%89%8D%E6%8F%90%EF%BC%9A%E7%9B%AE%E6%A0%87%E7%8E%B0%E5%AE%9E%E5%8F%AF%E8%A1%8C"><span class="nav-number">1.9.1.</span> <span class="nav-text">计划成功的前提：目标现实可行</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%95%BF%E6%9C%9F%E8%AE%A1%E5%88%92%E6%98%AF%E9%9C%80%E8%A6%81%E9%80%9A%E8%BF%87%E5%AE%9E%E8%B7%B5%E6%89%8D%E8%83%BD%E4%B9%A0%E5%BE%97%E7%9A%84%E8%83%BD%E5%8A%9B"><span class="nav-number">1.9.2.</span> <span class="nav-text">长期计划是需要通过实践才能习得的能力</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%89%E4%BA%9B%E6%97%B6%E5%80%99%E6%B2%A1%E5%BF%85%E8%A6%81%E5%81%9A%E8%AE%A1%E5%88%92"><span class="nav-number">1.9.3.</span> <span class="nav-text">有些时候没必要做计划</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#10-%E5%88%97%E8%A1%A8"><span class="nav-number">1.10.</span> <span class="nav-text">10.列表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%80%E6%96%B9%E4%BE%BF%E7%9A%84%E5%88%97%E8%A1%A8%E5%B7%A5%E5%85%B7%E6%98%AF%E7%BA%B8%E5%92%8C%E7%AC%94"><span class="nav-number">1.10.1.</span> <span class="nav-text">最方便的列表工具是纸和笔</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%88%97%E8%A1%A8%E6%B2%A1%E5%BF%85%E8%A6%81%E5%B7%A5%E6%95%B4"><span class="nav-number">1.10.2.</span> <span class="nav-text">列表没必要工整</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%88%97%E8%A1%A8%E4%B8%80%E5%AE%9A%E8%A6%81%E9%9A%8F%E6%89%8B%E5%8F%AF%E5%8F%8A"><span class="nav-number">1.10.3.</span> <span class="nav-text">列表一定要随手可及</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E4%BB%BB%E5%8A%A1%E6%B0%B8%E8%BF%9C%E5%8F%AA%E6%9C%89%E4%B8%80%E4%B8%AA"><span class="nav-number">1.10.4.</span> <span class="nav-text">最重要的任务永远只有一个</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%88%B6%E4%BD%9C%E4%B8%93%E9%97%A8%E7%9A%84%E4%B8%8B%E4%B8%80%E9%98%B6%E6%AE%B5%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8"><span class="nav-number">1.10.5.</span> <span class="nav-text">制作专门的下一阶段任务列表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BB%99%E6%AF%8F%E4%B8%AA%E4%BB%BB%E5%8A%A1%E5%88%B6%E5%AE%9A%E4%B8%80%E4%B8%AA%E6%A0%B8%E5%AF%B9%E5%88%97%E8%A1%A8"><span class="nav-number">1.10.6.</span> <span class="nav-text">给每个任务制定一个核对列表</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#11-%E6%B5%81%E7%A8%8B"><span class="nav-number">1.11.</span> <span class="nav-text">11.流程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%BA%E6%99%AF%E4%B8%80"><span class="nav-number">1.11.1.</span> <span class="nav-text">场景一</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%BA%E6%99%AF%E4%BA%8C"><span class="nav-number">1.11.2.</span> <span class="nav-text">场景二</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%BA%E6%99%AF%E4%B8%89"><span class="nav-number">1.11.3.</span> <span class="nav-text">场景三</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%BA%E6%99%AF%E5%9B%9B"><span class="nav-number">1.11.4.</span> <span class="nav-text">场景四</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%BA%E6%99%AF%E4%BA%94"><span class="nav-number">1.11.5.</span> <span class="nav-text">场景五</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#12-%E9%A2%84%E6%BC%94"><span class="nav-number">1.12.</span> <span class="nav-text">12.预演</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#13-%E9%AA%8C%E6%94%B6"><span class="nav-number">1.13.</span> <span class="nav-text">13.验收</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Spring&Friends"
+      src="/uploads/logo.png">
+  <p class="site-author-name" itemprop="name">Spring&Friends</p>
+  <div class="site-description" itemprop="description">博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。</div>
 </div>
-    </header>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">11</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <span class="exturl" data-url="aHR0cHM6Ly9naXRodWIuY29tL1NwcmluZ3poYw==" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;Springzhc"><i class="github fa-fw"></i>GitHub</span>
+      </span>
+      <span class="links-of-author-item">
+        <span class="exturl" data-url="bWFpbHRvOnNwcmluZ3poY0BpY2xvdWQuY29t" title="E-Mail → mailto:springzhc@icloud.com"><i class="envelope fa-fw"></i>E-Mail</span>
+      </span>
+  </div>
+  <div class="cc-license animated" itemprop="license">
+    <span class="exturl cc-opacity" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></span>
+  </div>
+
+        </div>
+      </div>
+    </div>
 
     
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+  </aside>
 
 
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
+    </div>
 
-          <div class="content">
-            
+    <div class="main-inner post posts-expand">
 
-  <div class="posts-expand">
-      
+
+  
+
+
+<div class="post-block">
   
   
-  <article itemscope itemtype="http://schema.org/Article" class="post-block " lang="zh-CN">
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
     <link itemprop="mainEntityOfPage" href="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/uploads/logo.png">
       <meta itemprop="name" content="Spring&Friends">
-      <meta itemprop="description" content="博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。">
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
       <meta itemprop="name" content="夜雨无眠">
+      <meta itemprop="description" content="博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="No.0004【读书】第三章：管理 | 夜雨无眠">
+      <meta itemprop="description" content="">
     </span>
       <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
+        <h1 class="post-title" itemprop="name headline">
           No.0004【读书】第三章：管理
-        </h2>
+        </h1>
 
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-calendar-o"></i>
-              </span>
-              <span class="post-meta-item-text">发表于</span>
-              
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
 
-              <time title="创建时间：2020-07-07 00:00:00 / 修改时间：21:29:19" itemprop="dateCreated datePublished" datetime="2020-07-07T00:00:00+08:00">2020-07-07</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-folder-o"></i>
-              </span>
-              <span class="post-meta-item-text">分类于</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E8%AF%BB%E4%B9%A6/" itemprop="url" rel="index">
-                    <span itemprop="name">读书</span>
-                  </a>
-                </span>
-                  ，
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E8%AF%BB%E4%B9%A6/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/" itemprop="url" rel="index">
-                    <span itemprop="name">时间管理</span>
-                  </a>
-                </span>
-            </span>
+      <time title="创建时间：2020-07-07 00:00:00 / 修改时间：21:29:19" itemprop="dateCreated datePublished" datetime="2020-07-07T00:00:00+08:00">2020-07-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%AF%BB%E4%B9%A6/" itemprop="url" rel="index"><span itemprop="name">读书</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%AF%BB%E4%B9%A6/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86/" itemprop="url" rel="index"><span itemprop="name">时间管理</span></a>
+        </span>
+    </span>
 
-          
-            <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv" style="display: none;">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-eye"></i>
-              </span>
-              <span class="post-meta-item-text">阅读次数：</span>
-              <span id="busuanzi_value_page_pv"></span>
-            </span><br>
-            <span class="post-meta-item" title="本文字数">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-file-word-o"></i>
-              </span>
-                <span class="post-meta-item-text">本文字数：</span>
-              <span>34k</span>
-            </span>
-            <span class="post-meta-item" title="阅读时长">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-clock-o"></i>
-              </span>
-                <span class="post-meta-item-text">阅读时长 &asymp;</span>
-              <span>31 分钟</span>
-            </span>
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-lines"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>34k</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>31 分钟</span>
+    </span>
+</div>
 
         </div>
       </header>
@@ -301,10 +309,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-
-      
-        <h1 id="第三章：管理"><a href="#第三章：管理" class="headerlink" title="第三章：管理"></a>第三章：管理</h1><h2 id="1-估算时间"><a href="#1-估算时间" class="headerlink" title="1.估算时间"></a>1.估算时间</h2><p>错误估算任务所需时间，是最常见，也是最致命的错误。在时间领域有一个与<span class="exturl" data-url="aHR0cDovL2dvby5nbC9uUUJVcg==" title="http://goo.gl/nQBUr">墨菲定律<i class="fa fa-external-link"></i></span>同源、但貌似悖论的<span class="exturl" data-url="aHR0cDovL2dvby5nbC9FQkMyZw==" title="http://goo.gl/EBC2g">侯世达法则<i class="fa fa-external-link"></i></span>值得牢记：</p>
+    <div class="post-body" itemprop="articleBody"><h1 id="第三章：管理"><a href="#第三章：管理" class="headerlink" title="第三章：管理"></a>第三章：管理</h1><h2 id="1-估算时间"><a href="#1-估算时间" class="headerlink" title="1.估算时间"></a>1.估算时间</h2><p>错误估算任务所需时间，是最常见，也是最致命的错误。在时间领域有一个与<a target="_blank" rel="noopener" href="http://goo.gl/nQBUr">墨菲定律</a>同源、但貌似悖论的<a target="_blank" rel="noopener" href="http://goo.gl/EBC2g">侯世达法则</a>值得牢记：</p>
 <blockquote>
 <p>完成一个任务实际花费的时间总会超过计划花费的时间，就算制定计划的时候考虑到本法则，也不能避免这种情况的发生。</p>
 </blockquote>
@@ -320,14 +325,14 @@
 <p>有些任务是你所熟悉的，即以前曾经做过的。由于已经做过一次（或多次），所以，你清楚地了解该任务的每一个环节，知道应该如何拆解任务、应该怎样分配拆解出来的子任务、每一个子任务有多少个步骤、每一个步骤需要耗费多长时间、哪些步骤需要格外小心……在这种情况下，正确估算完成任务需要的时间是很容易的。</p>
 <p>然而，有些任务是你所陌生的，那么在执行过程中就必然会遭遇各种所谓的“意外”。其实它们根本不是意外，只不过是因为你对任务不熟悉，它们才成为了“意外”。实际上，这些“意外”是任何完成该任务的人都必然会经历的事情。 只有完整地执行一次任务，该任务的属性由“陌生”变为“熟悉”之后，才有可能顺利解决这些“意外”。</p>
 <p>对学习来说，任务“陌生”的可能性更大，因为学习本身是一个探索未知的过程。完成学习任务常常需要花费比我们想象中多得多的时间。对工作来说，任务“熟悉”的可能性更大。因为工作本身是一个应用已知的过程。当然，不同的工作，情况还是有所不同。例如，有些工作需要更多创新，有些工作可能前所未有……所以，在现实生活中，我们需要完成的任务的真实属性往往是“一部分熟悉，一部分陌生”。这就从根本上解释了为什么前文描述的那个貌似悖论的法则总是应验——我们必须处理未知，而从陌生到熟悉，就需要花费时间去学习，这个过程无法逾越。</p>
-<p>多年前，我在网上读到<span class="exturl" data-url="aHR0cDovL25vcnZpZy5jb20=" title="http://norvig.com">彼得·诺维格<i class="fa fa-external-link"></i></span>的一篇文章：<span class="exturl" data-url="aHR0cDovL2dvby5nbC9TbjZV" title="http://goo.gl/Sn6U">《十年学会程序设计》<i class="fa fa-external-link"></i></span>（<a href="http://goo.gl/Z5Nv" target="_blank" rel="noopener"><em>Teach Yourself Programming in Ten Years</em></a>）。在这篇文章中，诺维格表示，人们购买那种名字类似“7天自学Java语言”的书是无知的表现，他认为，用10年时间学习程序设计才真正现实，也非常值当。</p>
+<p>多年前，我在网上读到<a target="_blank" rel="noopener" href="http://norvig.com/">彼得·诺维格</a>的一篇文章：<a target="_blank" rel="noopener" href="http://goo.gl/Sn6U">《十年学会程序设计》</a>（<a target="_blank" rel="noopener" href="http://goo.gl/Z5Nv"><em>Teach Yourself Programming in Ten Years</em></a>）。在这篇文章中，诺维格表示，人们购买那种名字类似“7天自学Java语言”的书是无知的表现，他认为，用10年时间学习程序设计才真正现实，也非常值当。</p>
 <blockquote>
-<p><span class="exturl" data-url="aHR0cDovL2dvby5nbC9FaHlORw==" title="http://goo.gl/EhyNG">约翰·海斯<i class="fa fa-external-link"></i></span>的研究（<span class="exturl" data-url="aHR0cDovL2dvby5nbC9Wb1dGYQ==" title="http://goo.gl/VoWFa">The Complete Problem Solver<i class="fa fa-external-link"></i></span>）和<span class="exturl" data-url="aHR0cDovL2dvby5nbC9NVnVBVQ==" title="http://goo.gl/MVuAU">本杰明·布鲁姆<i class="fa fa-external-link"></i></span>的研究（<span class="exturl" data-url="aHR0cDovL2dvby5nbC9uM2c0aw==" title="http://goo.gl/n3g4k">Developing Talent in Young People<i class="fa fa-external-link"></i></span>）表明，几乎在所有领域，培养专业技能大约需要10年。他们研究的领域包括国际象棋、作曲、绘画、钢琴、游泳、网球以及神经心理学、数学拓扑学。似乎没有真正的捷径——即使是在4岁时就展露音乐天赋的<span class="exturl" data-url="aHR0cDovL2dvby5nbC9GdHNxbA==" title="http://goo.gl/Ftsql">莫扎特<i class="fa fa-external-link"></i></span>，也仍然用了超过13年的时间才谱写出世界级的乐曲。</p>
-<p>再看看另一个领域的例子。<span class="exturl" data-url="aHR0cDovL2dvby5nbC9jUVFURg==" title="http://goo.gl/cQQTF">披头士乐队<i class="fa fa-external-link"></i></span>似乎是于1964年在<span class="exturl" data-url="aHR0cDovL2dvby5nbC9KZmQ5YQ==" title="http://goo.gl/Jfd9a">爱德·沙利文秀<i class="fa fa-external-link"></i></span>登台后突然火爆起来并成为第一乐队的，但他们其实从1957年就开始在利物浦、汉堡等地的小型俱乐部表演了。虽然他们很早就显现出了强大的吸引力，但对他们的成功具有决定意义的作品《佩珀中士（Sgt.Peppers）》也是1967年才发行的。</p>
-<p><span class="exturl" data-url="aHR0cDovL2dvby5nbC95UWo5bA==" title="http://goo.gl/yQj9l">塞缪尔·约翰逊<i class="fa fa-external-link"></i></span>甚至认为10年还不够，他说：“任何领域的卓越成就都必须用一生的努力才能取得；稍微低一点代价都无法换来。”<span class="exturl" data-url="aHR0cDovL2dvby5nbC9YOW9GTQ==" title="http://goo.gl/X9oFM">杰弗里·乔叟<i class="fa fa-external-link"></i></span>则感叹：“生命如此短暂，学习技艺需要的时间却如此绵长。”     </p>
+<p><a target="_blank" rel="noopener" href="http://goo.gl/EhyNG">约翰·海斯</a>的研究（<a target="_blank" rel="noopener" href="http://goo.gl/VoWFa">The Complete Problem Solver</a>）和<a target="_blank" rel="noopener" href="http://goo.gl/MVuAU">本杰明·布鲁姆</a>的研究（<a target="_blank" rel="noopener" href="http://goo.gl/n3g4k">Developing Talent in Young People</a>）表明，几乎在所有领域，培养专业技能大约需要10年。他们研究的领域包括国际象棋、作曲、绘画、钢琴、游泳、网球以及神经心理学、数学拓扑学。似乎没有真正的捷径——即使是在4岁时就展露音乐天赋的<a target="_blank" rel="noopener" href="http://goo.gl/Ftsql">莫扎特</a>，也仍然用了超过13年的时间才谱写出世界级的乐曲。</p>
+<p>再看看另一个领域的例子。<a target="_blank" rel="noopener" href="http://goo.gl/cQQTF">披头士乐队</a>似乎是于1964年在<a target="_blank" rel="noopener" href="http://goo.gl/Jfd9a">爱德·沙利文秀</a>登台后突然火爆起来并成为第一乐队的，但他们其实从1957年就开始在利物浦、汉堡等地的小型俱乐部表演了。虽然他们很早就显现出了强大的吸引力，但对他们的成功具有决定意义的作品《佩珀中士（Sgt.Peppers）》也是1967年才发行的。</p>
+<p><a target="_blank" rel="noopener" href="http://goo.gl/yQj9l">塞缪尔·约翰逊</a>甚至认为10年还不够，他说：“任何领域的卓越成就都必须用一生的努力才能取得；稍微低一点代价都无法换来。”<a target="_blank" rel="noopener" href="http://goo.gl/X9oFM">杰弗里·乔叟</a>则感叹：“生命如此短暂，学习技艺需要的时间却如此绵长。”	 </p>
 </blockquote>
-<p><img src="images/046_Image_1.png" alt=""></p>
-<p>在彼得·诺维格发表这篇文章的数年后，2008年11月，<span class="exturl" data-url="aHR0cDovL2dvby5nbC9KUkgyeQ==" title="http://goo.gl/JRH2y">马尔科姆·格莱德威尔<i class="fa fa-external-link"></i></span>出版了<span class="exturl" data-url="aHR0cDovL2dvby5nbC9ZbmRrUQ==" title="http://goo.gl/YndkQ">《异类》<i class="fa fa-external-link"></i></span>一书。在这本书中,格莱德威尔把“10年”换算成了更为精确的“10000小时”——想要出类拔萃，就要努力至少10000小时。</p>
+<p><img src="/uploads/loading.gif" data-original="/images/046_Image_1.png"></p>
+<p>在彼得·诺维格发表这篇文章的数年后，2008年11月，<a target="_blank" rel="noopener" href="http://goo.gl/JRH2y">马尔科姆·格莱德威尔</a>出版了<a target="_blank" rel="noopener" href="http://goo.gl/YndkQ">《异类》</a>一书。在这本书中,格莱德威尔把“10年”换算成了更为精确的“10000小时”——想要出类拔萃，就要努力至少10000小时。</p>
 <p>要想提高估算时间的能力，就要从现在开始养成习惯：做任何事情之前先判断其熟悉程度（或陌生程度），再据此判断估算完成任务所需要的时间。通常情况下，“反正比一般人想得长多了”倒是一个屡试不爽的假设。</p>
 <h2 id="2-及时行动"><a href="#2-及时行动" class="headerlink" title="2.及时行动"></a>2.及时行动</h2><p>接受任务之后，什么时候开始执行才好呢？比“越早开始越好”更切实的答案是“现在就开始”。所谓做事拖延，不是拖延着做事，而是拖延着不开始做事。明知自己拖延的人很痛苦，因为他们不是不知道该做什么，而是不知道为什么“无法进入状态”——这是他们能够想出来的对自己的行为最拿得出手的描述。</p>
 <p>明明已经焦虑到不行，拖延的人为什么迟迟不开始行 动？一个常见的原因是前文所述的“错误估算任务所需时间”， 总以为可以在最后期限之前完成，心里想着“时间还多的是 嘛！”可这并不是本质原因。本质原因在于恐惧——无论是来自内部的，还是来自外部的。</p>
@@ -346,7 +351,7 @@
 <p>任何一个任务都可以划分为两个部分，即相对简单的部分和相对困难的部分。如果世界上的任务都是由简单的部分构成，全无困难之处，那就没有人会遇到挫折或者遭受失败了。可现实明显并非如此。</p>
 <p>稍微思考一下就能明白，合理的时间安排应该是这样的：迅速做完简单的部分，把节约出来的时间放在困难部分的处理上。然而，很多人会下意识地回避困难，于是乎，他们的时间安排是这样的：用几乎全部时间处理简单的部分，至于困难的部分，干脆“掩耳盗铃”，视而不见，暗地里希望困难自动消失……</p>
 <p>这样的行为与做事的动机有关。人做事的动机往往来自两个截然相反的原因：奖励与惩罚。人都喜欢被奖励，讨厌被惩罚。从最浅的层面上看，尽力做能够获得奖励的事情显然是划算的，回避做可能招致惩罚的事情显然是合理的。然而，从另一个层面上看，接受惩罚往往是积累经验的起点，甚至是唯一的起点。这就是俗话所说的“吃一堑，长一智”。很多时候，为了能够“长一智”，必须先“吃一堑”，西方称之为“挫折教育”。</p>
-<p>很多事情并不是一过性的，总会阶段性地有奖有罚。受到奖励之后，原本有两个选项：“再次来过”和“见好就收”。有意思的是，绝大多数人会自动忽视第二个选项（这也是“<span class="exturl" data-url="aHR0cDovL2dvby5nbC9yYzhTUQ==" title="http://goo.gl/rc8SQ">庞兹骗局<i class="fa fa-external-link"></i></span>”生生不息的根本原因）。受到惩罚之后，同样有两个选项：“从此碰都不碰那件事情”和“挣扎着找一个出路”。同样有意思的是，绝大多数人还是会自动忽视第二个选项。</p>
+<p>很多事情并不是一过性的，总会阶段性地有奖有罚。受到奖励之后，原本有两个选项：“再次来过”和“见好就收”。有意思的是，绝大多数人会自动忽视第二个选项（这也是“<a target="_blank" rel="noopener" href="http://goo.gl/rc8SQ">庞兹骗局</a>”生生不息的根本原因）。受到惩罚之后，同样有两个选项：“从此碰都不碰那件事情”和“挣扎着找一个出路”。同样有意思的是，绝大多数人还是会自动忽视第二个选项。</p>
 <p>所以，很多人实际上根本不知道自己所谓的“喜欢做某件事情”很可能只是因为那件事情相对简单、容易获得奖励而已。拖延的人并非不做事，他们做事，甚至做很多事。拖延的人也并非不努力，他们会花很长时间去做事，但做的只是很多简单的事。他们每次回避困难的时候，都不是故意的，并且往往已经给自己找了恰当的借口。这借口太强大、太有力，以至他们真诚地相信：“我喜欢做有创意的事情，而现在手上的这些事情太枯燥，我确实提不起兴趣……”</p>
 <p>如果不能控制这种逃避的倾向，再多、再好的任务管理技巧都是无效的，因为任务中相当重要的一部分（通常因为重要而困难，也因为困难而重要）永远无法完成。所谓效率，是在任务完成之后才能够衡量的。这样看来，对逃避困难的人来讲，因为没有完整地完成任务，所以无论他们花了多长时间，也都没有效率（相当于分子为零）。</p>
 <p>现实中，这种现象无处不在。比如学习上，准备托福考试时只做阅读和听力但不练习口语和写作；比如工作上，做项目计划时只讨论做什么却从不提及怎么做；比如生活上，总是把“我爱你”挂在嘴边却从来不花时间想想恋人真正需要的是什么……这些问题都源自同一个习惯：专做简单的，回避困难的。</p>
@@ -361,7 +366,7 @@
 <p>背英语单词可以作为一个例子。</p>
 <p>如果某位学生正在准备托福考试，而且已经意识到他的任务是扩充词汇量，那么他该去背哪些单词？书店里有很多词汇书，他应该选择哪一本？正确答案是：视情况而定。哪怕先假定市面上的托福词汇书都是以合理的方式收录词汇，并且确实科学、准确地涵盖了应对托福考试的必要词汇，这些书也不一定是该考生的选择。如果目前他的基础词汇量很可能相对不完整，那么他应该先想办法搞定基础词汇，再去买托福词汇书中的某一本。</p>
 <p>这就是在回答“何事”的问题。这个问题往往不像看上去那么简单。</p>
-<p>现在假设这位考生已经搞定了基础词汇，又选择了我写的那本<span class="exturl" data-url="aHR0cDovL2dvby5nbC85cjFPYw==" title="http://goo.gl/9r1Oc">《TOEFL核心词汇21天突破》<i class="fa fa-external-link"></i></span>，那么他所面对的任务的“内容”就比较具体了。但是，还可以再具体一点：</p>
+<p>现在假设这位考生已经搞定了基础词汇，又选择了我写的那本<a target="_blank" rel="noopener" href="http://goo.gl/9r1Oc">《TOEFL核心词汇21天突破》</a>，那么他所面对的任务的“内容”就比较具体了。但是，还可以再具体一点：</p>
 <blockquote>
 <p>2007 年我开始着手写另外一本词汇书：《新TOEFL iBT词汇分类突破》。先是在网上公开，历经三年修订，无数学生试用之后，正式出版。</p>
 <p>扩充词汇量→托福词汇→托福核心词汇→21个单元→每个单元大约 100 个单词→一个单元分2次完成……</p>
@@ -373,7 +378,7 @@
 <p>▷ 先尝试做一两个阶段，测量一下完成一个阶段需要多长时间。</p>
 <p>▷ 按照测量的结果制作一个时间表，把其余若干个阶段所需要的时间填写完整（最终总是需要做一些调整的）。</p>
 <p>▷ 背单词需要重复，所以，每3个阶段过后要留出与完成1个阶段相等的时间去复习。这就意味着一共需要花费完成56（42+14）个阶段的时间。</p>
-<p>▷  每完成总任务的1/3，就增加与完成1个阶段相等的再复习时间。这就意味着一共需要花费完成59（56+3）个阶段的时间。</p>
+<p>▷  每完成总任务的1&#x2F;3，就增加与完成1个阶段相等的再复习时间。这就意味着一共需要花费完成59（56+3）个阶段的时间。</p>
 <p>▷ 学习过程中可能需要多次快速重复记忆，每次可能相当于完成3～5个阶段所需要的时间。由于熟悉程度的不断增加，每次重复记忆所需要的时间会越来越短，所以，预计进行3次重复记忆需要相当于10个阶段的时间。这就意味着一共需要花费完成69（59+10）个阶段的时间。</p>
 </blockquote>
 <p>做出以上规划后，还要认真思考完成每个阶段的具体步骤。当然，越具体越好。</p>
@@ -387,7 +392,7 @@
 <p>▷ 晚上睡觉前复习当天背的单词。</p>
 </blockquote>
 <p>有了这种思考，随后的一切行动会因此变得相当容易。</p>
-<p><img src="images/056_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/056_Image_1.png"></p>
 <p>做任何事情，学会思考方式最为重要。</p>
 <p>要学着像一个<u>项目管理者</u>那样思考——他们更多地关注“方法”，他们会花费比别人更多（多出许多倍）的时间去落实每一个步骤，在确认无误之后，他们才会有效地分配任务，团队才能够切实可靠地完成任务。一个学生在背单词的时候，他就是自己的项目主管，只有学会像项目管理者一样思考，他才能给自己分配具体的任务、制定切实可行的计划，最终高效地完成任务。</p>
 <blockquote>
@@ -403,7 +408,7 @@
 <p>最直接的办法是尽量将两个任务并行。比如，在跑步的时候听英语，在写文章的时候听音乐，在等班车的时候看书等。</p>
 <p>养成一个习惯——把要做的事情用纸笔写出来，把任务落到纸面上，就可以比较容易地分辨出哪些任务是简单而又机械的，哪些任务是相对复杂而又灵活的（对我个人来讲，需要思考的就是“非机械”的），然后，尝试把一个非机械的任务和一个机械的任务搭配起来完成。</p>
 <p>举两个我自己的例子。</p>
-<p>跑步是机械的，听有声读物（Audiobook）是非机械的（相对需要集中更多注意力），<u>这两件事情就可以一起做</u>。另一个例子是在我写文章的时候往往同时听着音乐，甚至在另外一块屏幕上放着电影。我可以这么做是有前提的：我的电脑接了两台显示器，并且都是25英寸宽屏。在这种情况下，即使同时播放两部电影，我的屏幕上还是有足够的空间。另一个我可以这么做的原因是我看过的电影太多（这两年是每天至少一部），以至于我对电影的理解能力非常强（就好像文章读多了阅读理解能力就会很强一样），大多数电影我只需要间或扫一下就可以，而且不会错过重要的细节。但是，对一些比较特别的电影，如<span class="exturl" data-url="aHR0cDovL2dvby5nbC83YXZwcA==" title="http://goo.gl/7avpp">《福斯特对话尼克松》<i class="fa fa-external-link"></i></span>、<span class="exturl" data-url="aHR0cDovL2dvby5nbC9UeWpqMA==" title="http://goo.gl/Tyjj0">《朗读者》<i class="fa fa-external-link"></i></span>、<span class="exturl" data-url="aHR0cDovL2dvby5nbC9SVmUzVGg=" title="http://goo.gl/RVe3Th">《革命之路》<i class="fa fa-external-link"></i></span>，还有一位读者推荐给我的<span class="exturl" data-url="aHR0cDovL2dvby5nbC9sU1ZsWg==" title="http://goo.gl/lSVlZ">《是，大臣》<i class="fa fa-external-link"></i></span>等，我就做不到边写文章边看，而是需要停下手中的事情专心地看。</p>
+<p>跑步是机械的，听有声读物（Audiobook）是非机械的（相对需要集中更多注意力），<u>这两件事情就可以一起做</u>。另一个例子是在我写文章的时候往往同时听着音乐，甚至在另外一块屏幕上放着电影。我可以这么做是有前提的：我的电脑接了两台显示器，并且都是25英寸宽屏。在这种情况下，即使同时播放两部电影，我的屏幕上还是有足够的空间。另一个我可以这么做的原因是我看过的电影太多（这两年是每天至少一部），以至于我对电影的理解能力非常强（就好像文章读多了阅读理解能力就会很强一样），大多数电影我只需要间或扫一下就可以，而且不会错过重要的细节。但是，对一些比较特别的电影，如<a target="_blank" rel="noopener" href="http://goo.gl/7avpp">《福斯特对话尼克松》</a>、<a target="_blank" rel="noopener" href="http://goo.gl/Tyjj0">《朗读者》</a>、<a target="_blank" rel="noopener" href="http://goo.gl/RVe3Th">《革命之路》</a>，还有一位读者推荐给我的<a target="_blank" rel="noopener" href="http://goo.gl/lSVlZ">《是，大臣》</a>等，我就做不到边写文章边看，而是需要停下手中的事情专心地看。</p>
 <blockquote>
 <p>现在，几乎所有的健身房都在跑步机前摆放了一台电视，只不过电视节目很无聊而已。</p>
 </blockquote>
@@ -429,11 +434,11 @@
 <p>我的健身教练就是一个例子。他非常酷，收取的课时费也很高——因为他就是比其他教练教得好。他的工作方式可以很好地说明上述“关键”。例如，我约他下午三点至四点半之间锻炼，结果有一天我迟到了（四点才到），那么他会一言不发地马上开始上课，四点半（我刚刚上了半小时课）的时候，他会说：“到时间了，下课。”可收取的费用还是一个半小时的费用。这位健身教练是有效率的。因为他的能力强，所以课排得满，所以他必须准时下课才能不耽误下一位客户的时间。之所以说他酷，是因为即便接下来的时间里他没有课，他也不会延长那一个小时。事实上，尽管会有一些人觉得他“不通情理”，但这确实是无可挑剔的做法。这样的做法可以非常有效地减少一种令人恼火的情况——因其他人的错误而耽误自己的时间。</p>
 <p>把自己的时间切分成“时间片”是一种很难习得的能力，我花了两三年时间才开始感觉自己可以相对自如地运用这种能力。不过这种能力在大多数时候用不上，只有在任务太多、时间太紧的情况下，我才使用这种能力。应用这种能力时，要先坐下来制定一个工作列表，把任务罗列出来，然后把自己的时间“切片”。我通常把“20分钟工作+5分钟休息”作为一个时间片，然后就开始像处理器一样处理任务。这样做可以保持相对长时间的高效率工作。</p>
 <p>尽管说起来很简单，但其实需要反复应用才能把这种简单的思考模式变成习惯。一旦养成精细拆分任务的习惯，效率就会在不知不觉间提高了。</p>
-<h2 id="6-感知时间"><a href="#6-感知时间" class="headerlink" title="6.感知时间"></a>6.感知时间</h2><p>只有与时间成为朋友，才能真正知道她的宝贵、懂得她的神奇。在这之前，我甚至不知道自己早已把她变成了敌人。挣扎了许多年，还以为自己在与这个世界争斗。突然有一天，我发现自己就像<span class="exturl" data-url="aHR0cDovL2dvby5nbC9GWU1oaQ==" title="http://goo.gl/FYMhi">塞万提斯<i class="fa fa-external-link"></i></span>笔下的那个骑士<span class="exturl" data-url="aHR0cDovL2dvby5nbC9nVjVSRA==" title="http://goo.gl/gV5RD">堂吉诃德<i class="fa fa-external-link"></i></span>。堂吉诃德有自己的身份标签——“骑士”，于是他有并坚守着符合他那个身份的“骑士精神”。在一次历险中，他把风车当作抗争对象，却无论如何都不明白他的敌人实际上是那看不见的“风”，还有那原本应该隶属于他自己的、却竟然完全不受他控制、反倒成了他的主人的“他的大脑”。</p>
+<h2 id="6-感知时间"><a href="#6-感知时间" class="headerlink" title="6.感知时间"></a>6.感知时间</h2><p>只有与时间成为朋友，才能真正知道她的宝贵、懂得她的神奇。在这之前，我甚至不知道自己早已把她变成了敌人。挣扎了许多年，还以为自己在与这个世界争斗。突然有一天，我发现自己就像<a target="_blank" rel="noopener" href="http://goo.gl/FYMhi">塞万提斯</a>笔下的那个骑士<a target="_blank" rel="noopener" href="http://goo.gl/gV5RD">堂吉诃德</a>。堂吉诃德有自己的身份标签——“骑士”，于是他有并坚守着符合他那个身份的“骑士精神”。在一次历险中，他把风车当作抗争对象，却无论如何都不明白他的敌人实际上是那看不见的“风”，还有那原本应该隶属于他自己的、却竟然完全不受他控制、反倒成了他的主人的“他的大脑”。</p>
 <p>与所有人一样，从小自命不凡的我当然也给自己贴过各种各样的标签。我崇尚公正，向往自由，渴望平等，憧憬希望。在相当长的一段时间里，我跟大多数人一样，观察到的是偏倚，感受到的是枷锁，体会到的是差距，意识到的是失望。我现在猜想，或许所有人都必然要经历这样一个阶段，不过只有少数人能够度过这一阶段。有一次，我在几百人的课堂上说：“很多人都曾不由自主地产生过自杀的念头。曾有过（哪怕瞬间而已）自杀念头的同学，麻烦你们诚实地举手。”当时几乎没有人不举手。然后，我说：“相信我，你并不孤独。”在发现自己竟然只不过是另一个堂吉诃德的那一瞬间，感觉真的是特别诡异：万念俱灰的同时却体会到浴火重生。直接来自感官的认识很容易与他人分享，然而思想上的体验却往往难以用语言表达。但，我想很多人都应该有过与我相同的体验。</p>
-<p>重生并不意味着当即脱胎换骨。有着成年人意识的“婴儿”如果能感受更多的欢乐，自然也有相对更大、更多的痛苦。那时我还不知道自己竟然有机会与时间做朋友，只是隐约明白不能再浪费时间而已。当然，现在我不再认为我有能力浪费时间，正如我作为一个人没有什么能力管理时间一样。顶多，我可以因为逃避一些责任而背叛时间——可那又是多么让人有罪恶感的事情？一位朋友读完<span class="exturl" data-url="aHR0cDovL2dvby5nbC9kc1dIOA==" title="http://goo.gl/dsWH8">米兰·昆德拉<i class="fa fa-external-link"></i></span>的小说<span class="exturl" data-url="aHR0cDovL2dvby5nbC9VYTZBTg==" title="http://goo.gl/Ua6AN">《生命中不能承受之轻》<i class="fa fa-external-link"></i></span>之后概括：逃避责任就会带来轻松，可那恰恰就是“生命中不能承受之轻”啊！</p>
+<p>重生并不意味着当即脱胎换骨。有着成年人意识的“婴儿”如果能感受更多的欢乐，自然也有相对更大、更多的痛苦。那时我还不知道自己竟然有机会与时间做朋友，只是隐约明白不能再浪费时间而已。当然，现在我不再认为我有能力浪费时间，正如我作为一个人没有什么能力管理时间一样。顶多，我可以因为逃避一些责任而背叛时间——可那又是多么让人有罪恶感的事情？一位朋友读完<a target="_blank" rel="noopener" href="http://goo.gl/dsWH8">米兰·昆德拉</a>的小说<a target="_blank" rel="noopener" href="http://goo.gl/Ua6AN">《生命中不能承受之轻》</a>之后概括：逃避责任就会带来轻松，可那恰恰就是“生命中不能承受之轻”啊！</p>
 <p>没有人会不了解自己的朋友。所谓真正的朋友，必然是也只能是那些最终被证明真正为我们所了解的少数人。同样的道理，如果竟然有机会与时间做朋友，也确实有与时间做朋友的愿望，又有什么理由不去耐心地了解关于时间的方方面面？</p>
-<p>每个人都有自己的运气。我也一样。我的好运之一是竟然在2005年的某一天在网上闲逛时看到了一本书——<span class="exturl" data-url="aHR0cDovL2dvby5nbC83MXlNYg==" title="http://goo.gl/71yMb">《奇特的一生》<i class="fa fa-external-link"></i></span>（作者<span class="exturl" data-url="aHR0cDovL2dvby5nbC9GZlB6cw==" title="http://goo.gl/FfPzs">格拉宁<i class="fa fa-external-link"></i></span>，1974年第一次发表）。这部被定义为“一部以真人真事为基础的文献性小说”讲述的是：一位苏联昆虫学家<span class="exturl" data-url="aHR0cDovL2dvby5nbC9UajR0aQ==" title="http://goo.gl/Tj4ti">亚历山大·亚历山德罗维奇·柳比歇夫<i class="fa fa-external-link"></i></span>是如何通过他所独创的“时间统计法”在一生中获得惊人成就的。</p>
+<p>每个人都有自己的运气。我也一样。我的好运之一是竟然在2005年的某一天在网上闲逛时看到了一本书——<a target="_blank" rel="noopener" href="http://goo.gl/71yMb">《奇特的一生》</a>（作者<a target="_blank" rel="noopener" href="http://goo.gl/FfPzs">格拉宁</a>，1974年第一次发表）。这部被定义为“一部以真人真事为基础的文献性小说”讲述的是：一位苏联昆虫学家<a target="_blank" rel="noopener" href="http://goo.gl/Tj4ti">亚历山大·亚历山德罗维奇·柳比歇夫</a>是如何通过他所独创的“时间统计法”在一生中获得惊人成就的。</p>
 <p>在这本书里，作者写道：</p>
 <blockquote>
 <p>所有的人，连亚历山大·亚历山德罗维奇·柳比歇夫亲近的人在内，谁都没有想到他留下的遗产有多大。</p>
@@ -476,7 +481,7 @@
 <p>基本工作合计——六小时四十五分。</p>
 </blockquote>
 <p>基于过程的记录，不仅更详尽，还有另外一个巨大的好处——结果不好的时候更容易找到缘由。想明白“基于过程的”与“基于结果的”两种记录之间的区别之后，我开始尝试着在自己记录的每个事件后面加上时间。</p>
-<p><img src="images/068_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/068_Image_1.png"></p>
 <p>实践了不到两个星期，我就体会到这种新的记录方法的另一个巨大好处：它会使你对时间的感觉越来越精确。前文讲过，每个人都会感觉“时间越来越快”，以及为什么每个人都会有这样的感觉，而这样的感觉会使我们产生很多不必要的焦虑。焦虑本身没有任何好处，只能带来负面影响。通过实践，我发觉这种基于过程的“事件―时间日志”记录可以调整我对时间的感觉，在估算任何任务的工作量的时候，都更容易确定“真正现实可行的目标”。此外，相对准确的估算又使得目标基本上都可以达成，由此可以算是“战胜了焦虑”。</p>
 <p>详细的记录令我获益匪浅，事实上，每个人都多少明白记录的重要性，可做记录的人并不多。举例来说，大部分人听说过“你不理财，财不理你”，可是意识到应该记录账目、管理金钱开销后，仍然只有少数人记账。这是为什么呢？发生这种现象最明显的原因是，记账并不轻松——不仅要在花销的当时记录下来，还要时常整理、分析，这使得许多人觉得记账麻烦，继而放弃。面对实实在在的钱款尚且如此，面对难以触碰的时间就更是随意了。</p>
 <p>解决这个问题的一个突破口，是寻找趁手的工具。</p>
@@ -485,7 +490,7 @@
 <p>“20%”计划：指网易员工可以用20%的工作时间做自由项目。</p>
 <p> 张志彬负责UI设计、iOS开发；王海波负责Android开发。</p>
 </blockquote>
-<p><img src="images/069_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/069_Image_1.png"></p>
 <p>在第三遍读《奇特的一生》这本书的时候，我才真正注意到这段话。</p>
 <blockquote>
 <p>柳比歇夫肯定形成了一种特殊的时间感。在我们机体深处滴答滴答走着的生物表，在他身上已成为一种感觉兼知觉器官。我作出这样推断的根据是：我同他见过两次面，在他日记中都有记载，时间记得十分准确——“一小时三十五分”、“一小时五十分”；然而当时他自然没有看表。我同他一起散步，不慌不忙，我陪着他；他借助于一种内在的注意力，感觉得到时针在表面上移动——对他来说，时间的急流是看得见摸得着的，他仿佛置身于这一急流之中，觉得出来光阴在冷冰冰地流逝。</p>
@@ -504,12 +509,13 @@
 <li>回家休息，打几个电话，接几个电话，想收 拾一下房间，但是决定下午再说，等于什么都没做。</li>
 <li>中午与朋友吃饭。12:00 到餐馆，13:45 离开。<br>花费 105 分钟。</li>
 <li>下午写了一篇文章。15:00 左右开始写，到<br>18:00 左右写完。差不多花费 180 分钟。</li>
-<li>……<br><br> （哈，我在写上面几行文字的时候，就发现自己期间还做了很多没办法或者不好意思写给别人看但确实没用的事……不过，你反正是写给自己的，不会让别人看到，所以，一定要如实记录。）<blockquote>
+<li>……</li>
+</ol>
+<p><br> （哈，我在写上面几行文字的时候，就发现自己期间还做了很多没办法或者不好意思写给别人看但确实没用的事……不过，你反正是写给自己的，不会让别人看到，所以，一定要如实记录。）</p>
+<blockquote>
 <p>二、认真回忆并记录前天做的事情。同样逐条记录下来。</p>
 <p>三、认真回忆并记录大前天做的事情。同样逐条记录下来。</p>
 </blockquote>
-</li>
-</ol>
 <h3 id="第二组练习"><a href="#第二组练习" class="headerlink" title="第二组练习"></a>第二组练习</h3><p>做这组练习也只需要一个下午的时间就够了。</p>
 <blockquote>
 <p>一、认真回忆并记录上周做的事情。</p>
@@ -544,20 +550,20 @@
 </blockquote>
 <p>当然，根据个人喜好，你也可以用“1、0、−1”进行标注。同样的事情可以通过很多种方法完成，选择自己喜欢的方法往往就是最优策略。</p>
 <p>我甚至建议一开始只要给每个任务非常简单地标注“重要”和“不重要”就行了。这样，标注就会变得相当简单——在那些重要的任务之前加上一个表示重点的符号就可以了。有人喜欢用星号（*），我个人喜欢一笔就可以画出的五角星（☆）。当然，还有一种更简洁的做法就是把那个任务圈出来或者在前面画个圈（○）。</p>
-<p><img src="images/075_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/075_Image_1.png"></p>
 <p>一旦开始尝试去给要做的事情标注权重，你会发现，这件事并没有那么容易，即便只用最简单的方法——只用“重要”和“不重要”进行标注，因为我们必须分辨“真的重要”和“显得重要”，以及“真的不重要”和“显得不重要”，可对照下图来看。</p>
 <p>考虑之后，我们需要重新审视一下已经被标记为“重要”的那些任务，因为其中必然有一些只不过是“显得重要”而已。同时还需要重新审视一下那些被标记为“不重要”的任务，因为其中总有一些实际上只是“显得不重要”。这样一来，某些权重标注一定会被修改。</p>
 <p>判断一项任务是否“真的重要”其实只需要一个标准：这项任务的完成是否确实对目标达成有益。可是，作为一个正常的、健全的、拥有七情六欲的普通人来讲，不挣扎一下，就很难完全专注于这个最关键、最根本的决策标准。</p>
 <p>每个人都喜欢做有趣的事情，做的时候往往并不关心这件事到底有没有用。可是，有趣的事不见得有用啊！</p>
 <p>如果我们能甩甩头，强迫自己理智一些，就会知道：无用的事情，哪怕非常有趣都不应该去做；而有用的事情，哪怕非常无趣，都应该去做。请你认真面对自己想想看：过去一直是这样用理智指导自己行为的吗？（可对照下图检查一下，用阴影标出有用的事情。）</p>
-<p><img src="images/076_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/076_Image_1.png"></p>
 <p>审视一下自己的生活，你就可能痛苦地发现自己经常仅仅因为非常有趣就去做的那些事其实没什么用。比如，你在3月的时候设定了一个目标——6月参加托福考试，可是到了5月底才发现，其实过去的两个月里，做的最多的事情是跟朋友打牌或者泡吧。再比如，你在早上决定白天要背200个单词，可是背到第20个单词的时候，朋友来电话说要请你吃饭，然后你就去了，喝多了回来，直接上床睡觉——甚至连最重要的习惯——记录时间开销都放弃了。</p>
 <p>目标不用向任何人学习，每个人都或多或少、或清楚明了或含混模糊地有自己的目标——不管是什么所谓的“理想”或者“痴心妄想”。现在就开始把自己的那些哪怕不切实际的目标作为标准来判断吧——判断每项任务的真实属性，然后选择“真的重要的”或者“显得不重要的”。</p>
 <p>相信我，养成任何一个哪怕很小的习惯都需要挣扎。然而，貌似痛苦的挣扎过程，在将来的某个时刻终将变得其乐无穷。</p>
-<h2 id="9-计划"><a href="#9-计划" class="headerlink" title="9.计划"></a>9.计划</h2><p>套用<span class="exturl" data-url="aHR0cDovL2dvby5nbC8zQnN3eQ==" title="http://goo.gl/3Bswy">莎翁<i class="fa fa-external-link"></i></span>“生存还是毁灭，是个问题（To be, or not to be: that is the question）”的句式，很多时候，我们面临的抉择就是“计划还是率性，是个问题”。在大多数情况下，计划总是必要的。在与计划相关的格言中，我最喜欢的是：“我们不是计划着失败，而是失败地计划 (People don’t plan to fail, they fail to plan)。”</p>
-<p><img src="images/080_Image_1.png" alt=""></p>
+<h2 id="9-计划"><a href="#9-计划" class="headerlink" title="9.计划"></a>9.计划</h2><p>套用<a target="_blank" rel="noopener" href="http://goo.gl/3Bswy">莎翁</a>“生存还是毁灭，是个问题（To be, or not to be: that is the question）”的句式，很多时候，我们面临的抉择就是“计划还是率性，是个问题”。在大多数情况下，计划总是必要的。在与计划相关的格言中，我最喜欢的是：“我们不是计划着失败，而是失败地计划 (People don’t plan to fail, they fail to plan)。”</p>
+<p><img src="/uploads/loading.gif" data-original="/images/080_Image_1.png"></p>
 <h3 id="计划成功的前提：目标现实可行"><a href="#计划成功的前提：目标现实可行" class="headerlink" title="计划成功的前提：目标现实可行"></a>计划成功的前提：目标现实可行</h3><p>字典里说，所谓“成功”就是“获得预期的结果，达到目的”。这是我所见过的对“成功”最简洁、最清楚、最无副作用的定义。有了目标，就可以倒推每个实施步骤，最终自然形成了计划。所有最终真正执行到底的计划，都是因为其目标现实可行。</p>
-<p>有一句话令我印象深刻：“失败只有一种，就是半途而废。”但是，另一个事实也同样令人印象深刻——坚持到底不见得一定会成功。如果一个人的目标是制造永动机或者炼制长生不老丹，他无论怎样坚持不懈，理论上都是没有意义的，因为这样的目标不现实。还有一种值得注意的情况是：有些最终通过坚持不懈可以达成的目标对一个寿命有限的人来说依然是不现实的。比如，人类梦想可以像鸟儿一样在空中翱翔，可不是近一二百年才开始出现的念头。事实上，在<span class="exturl" data-url="aHR0cDovL2dvby5nbC9KY3pjMQ==" title="http://goo.gl/Jczc1">莱特兄弟<i class="fa fa-external-link"></i></span>1903年12月17日第一次成功进行试验飞行之前，漫长的人类历史中曾有无数的人用各种各样的方法尝试飞行，但其中很多人都摔死了，活下来的也基本上郁郁而终。</p>
+<p>有一句话令我印象深刻：“失败只有一种，就是半途而废。”但是，另一个事实也同样令人印象深刻——坚持到底不见得一定会成功。如果一个人的目标是制造永动机或者炼制长生不老丹，他无论怎样坚持不懈，理论上都是没有意义的，因为这样的目标不现实。还有一种值得注意的情况是：有些最终通过坚持不懈可以达成的目标对一个寿命有限的人来说依然是不现实的。比如，人类梦想可以像鸟儿一样在空中翱翔，可不是近一二百年才开始出现的念头。事实上，在<a target="_blank" rel="noopener" href="http://goo.gl/Jczc1">莱特兄弟</a>1903年12月17日第一次成功进行试验飞行之前，漫长的人类历史中曾有无数的人用各种各样的方法尝试飞行，但其中很多人都摔死了，活下来的也基本上郁郁而终。</p>
 <p>我用上面的例子说明问题，也是事出有因的。曾经有位同学来问我对他出国留学的可能性的看法。在仔细了解了他的现状、目标以及他所拥有的可准备时间之后，我对他说：“你想用半年时间实现这样的飞跃，是不可能的。我告诉你，你的情况，至少还需要两年时间。”我看到他做出了惊讶的表情，但并没有理会我的话，只好接着说：“我看，你还是别浪费时间了，去做些实际的事情吧。”</p>
 <p>原本以“事事鼓励他人”为乐的我，这一次泼的肯定是满满一盆冷水。这位同学露出失望的表情，不甘心地说：“没有什么事情是不可能的！几百年前人们都不相信人可以飞上天，到现在不都已经证明他们是愚蠢的了吗？”我只好苦笑：“你能活多少年？你刚刚不还跟我说，你只有六个月时间吗？我让你用两年时间，你却又说不可能……”那位同学突然发作，几乎对我咆哮起来：“我看你根本不配做老师，一点忙都帮不上，没用！”我想，我应该闭嘴了。</p>
 <p>我知道那位同学的愤怒本质上并非针对我，只是在那一瞬间，他被现实打击到了失控的地步。我不觉得在这时善意的安慰与鼓励和虚伪的欺骗有什么分别。他生气不是因为我说了实话，而是因为没听到他想要听到的话。现实生活中我们可以看到很多这样活生生的拒绝现实的例子，我想，任何一个冷静的人，都不希望自己有一天变成那个样子。</p>
@@ -571,14 +577,14 @@
 <p>事情往往并不像想象中那么简单。我们更常面临的尴尬是：如果不开始行动，根本就无从判断目标是不是确实可行，或者反过来，目标是不是确实不可行。于是，往往只有开始行动之后，才能做出正确的判断。在行动过程中，如果发现既定的目标确实是不现实、不可行的，那么“半途而废”不仅不意味着失败，反而意味着决策者的无比理智。</p>
 <h3 id="长期计划是需要通过实践才能习得的能力"><a href="#长期计划是需要通过实践才能习得的能力" class="headerlink" title="长期计划是需要通过实践才能习得的能力"></a>长期计划是需要通过实践才能习得的能力</h3><p>在某高校开讲座的时候，我曾顺带说起自己跨度颇大的职业生涯：上大学学会计，毕业之后做销售，多年以后竟然跑到新东方教英语，现在是自由工作者……我不知道自己将来会做什么，反正我知道自己今后肯定还会做一些别说身边的人，甚至连我自己都会惊讶的事情。</p>
 <p>其实，我个人并不相信什么“职业规划”。也许是我机会不好，大学毕业的时候身边没有什么职业咨询人，自己也迷迷糊糊不知道应该去问谁，而到了现在，身边净是著名的、资深的职业规划大师，竟然也没谁给我在这方面出出主意。</p>
-<p>我很小的时候就知道有些人竟然可以制定长达几十年甚至一生的计划，而后一丝不苟地执行下去——当年读<span class="exturl" data-url="aHR0cDovL2dvby5nbC9kUUU5eQ==" title="http://goo.gl/dQE9y">《基督山伯爵》<i class="fa fa-external-link"></i></span>的时候觉得故事中的人物牛就牛在这里。后来，看<span class="exturl" data-url="aHR0cDovL2dvby5nbC9CRDNyWA==" title="http://goo.gl/BD3rX">斯蒂芬·金<i class="fa fa-external-link"></i></span>的小说改编的电影<span class="exturl" data-url="aHR0cDovL2dvby5nbC9QZHNFTQ==" title="http://goo.gl/PdsEM">《肖申克的救赎》<i class="fa fa-external-link"></i></span>，再次觉得这样的牛人必然存在于这世界的某个角落，不过，反正不是我。</p>
+<p>我很小的时候就知道有些人竟然可以制定长达几十年甚至一生的计划，而后一丝不苟地执行下去——当年读<a target="_blank" rel="noopener" href="http://goo.gl/dQE9y">《基督山伯爵》</a>的时候觉得故事中的人物牛就牛在这里。后来，看<a target="_blank" rel="noopener" href="http://goo.gl/BD3rX">斯蒂芬·金</a>的小说改编的电影<a target="_blank" rel="noopener" href="http://goo.gl/PdsEM">《肖申克的救赎》</a>，再次觉得这样的牛人必然存在于这世界的某个角落，不过，反正不是我。</p>
 <p>在相当长的一段时间里，我总觉得自己没办法不随波逐流。上大学的时候流行读双学位，于是我也跑到吉林大学混了个什么“国际经济与关系”专业的第二学位……可从毕业到现在，别说这个第二学位的证书，就是原专业的本科毕业证书我也一次都没用过。那个时候，还流行大四学生考驾照，当然我也想办法弄了些钱跑去拿了一个，让班里的同学们很是羡慕，可毕业之后赚到了足够的钱才发现，自己总是在几个城市间穿梭，买车是完全没必要的事情，后来终于安定了，发现还是打车更方便、更有效率，于是我至今没有用过那本驾照，算算已经 10 多年没有年检了……</p>
 <p>有人说“计划总是没有变化快”。这话听上去挺现实，却没说到点子上。计划总是被变化打乱的深层次的原因在于：计划过于长远。事实上，无论变化多快，计划总应该是有的，只是在制定计划的时候，应该考虑到变化，应该以自身的情况分析自己究竟适合制定多久的计划。</p>
 <p>以我为例。我曾尝试制定年度计划，却无能力完成。于是，在再次平静接受自己天分平平这一事实的同时，我一口气把计划期限缩短到一个星期。通过实践发现：如果一个计划的期限只有一个星期，我是很容易坚持下来，并且往往可以出色完成的。这个发现令我非常开心，因为我发现自己还是可以做一些事情的。而随着时间的推移，我发现自己竟然可以慢慢把计划期限延长，两个星期、一个月，后来甚至可以制定一个季度的计划！</p>
 <p>直到近30岁的时候，我才小心翼翼地把自己制定计划的期限延长到一年。直到今天，我也依然以一年作为计划制定的最长期限。依靠这些计划，2000年，我用了半年时间准备各种考试，而后跑到新东方应聘。几经周折终于开始在新东方讲课后，我用了一年时间把自己变成国外部学生评价最好的老师。再三年之后，我用了一年时间准备离开新东方——计划创业。后来，我竟然发现一年时间根本不够，于是又用了一年的时间认真寻找方向……。</p>
 <p>在目标现实可行、方向确定的情况下，辅以计划，才能成功。一般来讲，期限越短、内容越清晰，目标就越容易实现。长期目标、人生理想固然要有，但理想这东西往往太遥远，以至我们总是看不清楚。不过，看不清楚也没关系，“千里之行始于足下”，我们实际要做的事情只是一步一步地走，把每一步都走好，走得足够踏实。至于“千里”之外的终点，既然连看都看不清，就不用花时间去想了，因为想了也没用。</p>
 <p>在这里，我只是朴素地用自己的经验得出适合自己的结论：没有人能给我做职业规划。其原因除了我固执的个性使我不可能把自己的命运交到别人手里之外，还有一个经验告诉我的硬道理：生活本身充满了意外，并且，总是意外到无以复加的地步。</p>
-<p>这并非仅是我个人的观点，斯坦福大学<span class="exturl" data-url="aHR0cDovL2dvby5nbC9YWktOZg==" title="http://goo.gl/XZKNf">约翰·克拉姆博兹教授<i class="fa fa-external-link"></i></span>在他的<span class="exturl" data-url="aHR0cDovL2dvby5nbC91WEJ0cQ==" title="http://goo.gl/uXBtq">《运气并非偶然》<i class="fa fa-external-link"></i></span>一书里说：“我的一生以及整个事业都在被不可预期的事件影响着。”而他的调查发现，在35岁时仍然在做自己18岁时最想做的事情的人，在整个样本群体中占的比例小到可以忽略不计。</p>
+<p>这并非仅是我个人的观点，斯坦福大学<a target="_blank" rel="noopener" href="http://goo.gl/XZKNf">约翰·克拉姆博兹教授</a>在他的<a target="_blank" rel="noopener" href="http://goo.gl/uXBtq">《运气并非偶然》</a>一书里说：“我的一生以及整个事业都在被不可预期的事件影响着。”而他的调查发现，在35岁时仍然在做自己18岁时最想做的事情的人，在整个样本群体中占的比例小到可以忽略不计。</p>
 <p>由此可知：做长期计划显然是正确并且必需的，但是，并非每个人都有制定长期计划的能力。这种能力可跻身最重要的能力之位，拥有它需要挣扎、需要努力、需要从一点一滴做起。不要一上来就制定过长的计划。哪怕制定一个一星期的计划，都不是很容易的事情——实际做一下就知道了。</p>
 <p>如果你对你的将来充满迷惑，相信我，你并不孤独。然而，充满迷惑并不意味着你要不知所措。雾里看花，谁都看不清楚，但我相信，只要不停地往前走，早晚可以走到一个鲜花盛开的地方，在那里，无论雾有多大，我们总是可以看到那些“花”，因为距离已经足够近了。</p>
 <h3 id="有些时候没必要做计划"><a href="#有些时候没必要做计划" class="headerlink" title="有些时候没必要做计划"></a>有些时候没必要做计划</h3><p>估计没有人会否认计划的重要性。所有的时间管理书籍都会详细地介绍制定计划、执行计划的基本步骤和技巧。可问题是，为什么很多人买过这种书籍，并且无数次准备听从那些专家的建议，最终却无一例外地不了了之呢？原因很多，一个特别重要的是：计划固然重要，行动更为重要。</p>
@@ -646,12 +652,12 @@
 <p>我并不能克服恐惧，而是仅仅做到了习惯恐惧。然而，就算是这种退而求其次的“习惯恐惧”，都需要努力和挣扎。努力的方法，就是在课前做很多很多的准备工作。我甚至为此多多少少有了一些强迫症状——准备的内容必须多到实际讲课内容的两倍以上才能踏实。不过，这样的恐惧倒成了动力，它使得我的很多课程和讲演都最终有了多个版本。我还会再把这些版本各自演练很多次。这样的准备使我一旦进入状态，就肯定无所畏惧。因为知道了结果，我也就可以做到在开始的时候任凭恐惧陪伴。</p>
 <p>我父亲的一句话帮了我。他说：“相信我，你并不孤独。”我之所以认为自己可以想出办法解决对演讲的恐惧，就是因为我知道很多人都害怕当众演讲。<u>有些人甚至把“害怕当众演讲”与“害怕死亡”相提并论</u>。害怕死亡的理由自然不必说，而害怕当众演说的原因，人们却未必真的了解。其实很简单——准备不足，所以害怕。</p>
 <blockquote>
-<p>参见大卫·沃伦金斯基与他人合著的《列表汇集》（1977），以及斯科特·博克顿所著的《演讲之禅》（2009）。电影<span class="exturl" data-url="aHR0cDovL2dvby5nbC9ld01yVQ==" title="http://goo.gl/ewMrU">《美国黑帮》<i class="fa fa-external-link"></i></span>（2007）里也提到了这件事。</p>
+<p>参见大卫·沃伦金斯基与他人合著的《列表汇集》（1977），以及斯科特·博克顿所著的《演讲之禅》（2009）。电影<a target="_blank" rel="noopener" href="http://goo.gl/ewMrU">《美国黑帮》</a>（2007）里也提到了这件事。</p>
 </blockquote>
 <p>我曾因为觉得自己缺乏急智而自卑过相当长一段时间，直到读了一本前苏联克格勃特工的自传才改变看法。我现在早已找不到那本书，也想不起主人公完整的名字，只隐约记得好像叫“什么什么年科”，姑且就称呼他为“年科同志”吧。</p>
 <p>书中提到，“年科同志”有一次被一群美国特工追杀，手中的左轮手枪已经没有子弹，只能靠奔跑摆脱厄运。在这个过程中，他冲下了一段长长的大理石台阶，跑着跑着，突然做出了一个常人无法想象的动作——停步蹲了下来。在这段时间里，追赶他的那些特工因为高度和视角的关系，无法用枪射中他，同时，他因此赢得了宝贵的七八秒，得以从口袋里拿出子弹装进左轮手枪，打得追赶他的那些特工慌忙寻找掩体自保，从而最终成功逃脱。</p>
 <p>在“年科同志”后来的回忆里说，当时他之所以能做出一个那么令人震惊的动作，是因为在他脑子里这个动作已经提前演练过不知道多少次，而他也设想过不知道多少种逃跑时可能发生的状况——他从一开始就知道自己早晚有一天会遇到那样的追杀。他说，所有高级特工都明白一个简单的原理：任何动作演练到一定次数，就能准确完成——甚至是在无意识的情况下，而他只不过是把这个原理应用到了极致而已。</p>
-<p><img src="images/099_Image_1.png" alt=""></p>
+<p><img src="/uploads/loading.gif" data-original="/images/099_Image_1.png"></p>
 <h2 id="13-验收"><a href="#13-验收" class="headerlink" title="13.验收"></a>13.验收</h2><p>很多人做事半途而废、不了了之的根本原因在于从未想过要给自己执行任务时的表现设计一个验收机制。最基本的验收机制是针对最终结果的，部分有经验的人因为在做事之前总是更关注步骤，并会按照需求将任务拆分成若干个子任务，所以，他们甚至会为每一个步骤设计相应的验收机制。</p>
 <p>其实，我们每个人从小就开始接受这种训练，而可笑的是，这种训练从未达成设计者的目标，并且最终的结果总是恰恰相反。</p>
 <p>这种训练就是“考试”。学校对学生学习任务的执行效果不仅有确定的验收机制——考试，还将其细分为很多类别——小测验、期中考试、期末考试。这本是成功完成任务所必须的，而由于种种原因，长达十数年的所谓“正规教育体系”竟然几乎使每一个经历过它的人讨厌考试。</p>
@@ -672,190 +678,84 @@
     
     
     
-        
 
-<div>
-<ul class="post-copyright">
+    <footer class="post-footer">
+          
+
+<div class="post-copyright">
+<ul>
   <li class="post-copyright-author">
-    <strong>本文作者： </strong>Spring&Friends
+      <strong>本文作者： </strong>Spring&Friends
   </li>
   <li class="post-copyright-link">
-    <strong>本文链接：</strong>
-    <a href="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/" title="No.0004【读书】第三章：管理">https://springzhc.github.io/2020/07/07/No-0004【读书】第三章-管理/</a>
+      <strong>本文链接：</strong>
+      <a href="https://springzhc.github.io/2020/07/07/No-0004%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%B8%89%E7%AB%A0-%E7%AE%A1%E7%90%86/" title="No.0004【读书】第三章：管理">https://springzhc.github.io/2020/07/07/No-0004【读书】第三章-管理/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <span class="exturl" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><i class="fa fa-fw fa-creative-commons"></i>BY-NC-SA</span> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <span class="exturl" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</span> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
 
-
-      <footer class="post-footer">
-          
           <div class="post-tags">
               <a href="/tags/%E8%BD%AC%E8%BD%BD/" rel="tag"><i class="fa fa-tag"></i> 转载</a>
           </div>
 
         
 
-
-        
-    <div class="post-nav">
-      <div class="post-nav-item">
-    <a href="/2020/07/07/No-0006%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E4%BA%94%E7%AB%A0-%E6%80%9D%E8%80%83/" rel="prev" title="No.0006【读书】第五章：思考">
-      <i class="fa fa-chevron-left"></i> No.0006【读书】第五章：思考
-    </a></div>
-      <div class="post-nav-item">
-    <a href="/2020/07/07/No-0007%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%BA%A4%E6%B5%81/" rel="next" title="No.0007【读书】第六章：交流">
-      No.0007【读书】第六章：交流 <i class="fa fa-chevron-right"></i>
-    </a></div>
-    </div>
-      </footer>
-    
-  </article>
-  
-  
-  
-
-  </div>
-
-
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2020/07/07/No-0007%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%BA%A4%E6%B5%81/" rel="prev" title="No.0007【读书】第六章：交流">
+                  <i class="fa fa-angle-left"></i> No.0007【读书】第六章：交流
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/2020/07/07/No-0005%E3%80%90%E8%AF%BB%E4%B9%A6%E3%80%91%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E5%AD%A6%E4%B9%A0/" rel="next" title="No.0005【读书】第四章：学习">
+                  No.0005【读书】第四章：学习 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
           </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let activeClass = CONFIG.comments.activeClass;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          文章目录
-        </li>
-        <li class="sidebar-nav-overview">
-          站点概览
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
-          <div class="post-toc motion-element"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#第三章：管理"><span class="nav-number">1.</span> <span class="nav-text">第三章：管理</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-估算时间"><span class="nav-number">1.1.</span> <span class="nav-text">1.估算时间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-及时行动"><span class="nav-number">1.2.</span> <span class="nav-text">2.及时行动</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-直面困难"><span class="nav-number">1.3.</span> <span class="nav-text">3.直面困难</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#4-关注步骤"><span class="nav-number">1.4.</span> <span class="nav-text">4. 关注步骤</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#5-并行串行"><span class="nav-number">1.5.</span> <span class="nav-text">5.并行串行</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#6-感知时间"><span class="nav-number">1.6.</span> <span class="nav-text">6.感知时间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#7-记录开销"><span class="nav-number">1.7.</span> <span class="nav-text">7.记录开销</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#第一组练习"><span class="nav-number">1.7.1.</span> <span class="nav-text">第一组练习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#第二组练习"><span class="nav-number">1.7.2.</span> <span class="nav-text">第二组练习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#第三组练习"><span class="nav-number">1.7.3.</span> <span class="nav-text">第三组练习</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#8-制订预算"><span class="nav-number">1.8.</span> <span class="nav-text">8.制订预算</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#9-计划"><span class="nav-number">1.9.</span> <span class="nav-text">9.计划</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#计划成功的前提：目标现实可行"><span class="nav-number">1.9.1.</span> <span class="nav-text">计划成功的前提：目标现实可行</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#长期计划是需要通过实践才能习得的能力"><span class="nav-number">1.9.2.</span> <span class="nav-text">长期计划是需要通过实践才能习得的能力</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#有些时候没必要做计划"><span class="nav-number">1.9.3.</span> <span class="nav-text">有些时候没必要做计划</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#10-列表"><span class="nav-number">1.10.</span> <span class="nav-text">10.列表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#最方便的列表工具是纸和笔"><span class="nav-number">1.10.1.</span> <span class="nav-text">最方便的列表工具是纸和笔</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#列表没必要工整"><span class="nav-number">1.10.2.</span> <span class="nav-text">列表没必要工整</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#列表一定要随手可及"><span class="nav-number">1.10.3.</span> <span class="nav-text">列表一定要随手可及</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#最重要的任务永远只有一个"><span class="nav-number">1.10.4.</span> <span class="nav-text">最重要的任务永远只有一个</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#制作专门的下一阶段任务列表"><span class="nav-number">1.10.5.</span> <span class="nav-text">制作专门的下一阶段任务列表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#给每个任务制定一个核对列表"><span class="nav-number">1.10.6.</span> <span class="nav-text">给每个任务制定一个核对列表</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#11-流程"><span class="nav-number">1.11.</span> <span class="nav-text">11.流程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#场景一"><span class="nav-number">1.11.1.</span> <span class="nav-text">场景一</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#场景二"><span class="nav-number">1.11.2.</span> <span class="nav-text">场景二</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#场景三"><span class="nav-number">1.11.3.</span> <span class="nav-text">场景三</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#场景四"><span class="nav-number">1.11.4.</span> <span class="nav-text">场景四</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#场景五"><span class="nav-number">1.11.5.</span> <span class="nav-text">场景五</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#12-预演"><span class="nav-number">1.12.</span> <span class="nav-text">12.预演</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#13-验收"><span class="nav-number">1.13.</span> <span class="nav-text">13.验收</span></a></li></ol></li></ol></div>
-      </div>
-      <!--/noindex-->
-
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-    <img class="site-author-image" itemprop="image" alt="Spring&Friends"
-      src="/uploads/logo.png">
-  <p class="site-author-name" itemprop="name">Spring&Friends</p>
-  <div class="site-description" itemprop="description">博观而约取，厚积而薄发；集众人之力，铸光芒神剑；汝神兵在握，可开光明前程。</div>
+    </footer>
+  </article>
 </div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
-        
-          <span class="site-state-item-count">11</span>
-          <span class="site-state-item-name">日志</span>
-        </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-            <a href="/categories/">
-          
-        <span class="site-state-item-count">4</span>
-        <span class="site-state-item-name">分类</span></a>
-      </div>
-      <div class="site-state-item site-state-tags">
-            <a href="/tags/">
-          
-        <span class="site-state-item-count">2</span>
-        <span class="site-state-item-name">标签</span></a>
-      </div>
-  </nav>
+
+
+
+
+
+
 </div>
-  <div class="links-of-author motion-element">
-      <span class="links-of-author-item">
-        <span class="exturl" data-url="aHR0cHM6Ly9naXRodWIuY29tL1NwcmluZ3poYw==" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;Springzhc"><i class="fa fa-fw fa-github"></i>GitHub</span>
-      </span>
-      <span class="links-of-author-item">
-        <span class="exturl" data-url="bWFpbHRvOnNwcmluZ3poY0BpY2xvdWQuY29t" title="E-Mail → mailto:springzhc@icloud.com"><i class="fa fa-fw fa-envelope"></i>E-Mail</span>
-      </span>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="beian"><span class="exturl" data-url="aHR0cHM6Ly9iZWlhbi5taWl0Lmdvdi5jbg==">null </span>
   </div>
-  <div class="cc-license motion-element" itemprop="license">
-    <span class="exturl cc-opacity" data-url="aHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLXNhLzQuMC9kZWVkLnpo"><img src="/images/cc-by-nc-sa.svg" alt="Creative Commons"></span>
+  <div class="copyright">
+    &copy; 2019 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="registered"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Spring&Friends</span>
   </div>
-
-
-
-      </div>
-
-    </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
-
-
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-  <div class="beian"><span class="exturl" data-url="aHR0cDovL3d3dy5iZWlhbi5taWl0Lmdvdi5jbg==">null </span>
-  </div>
-
-<div class="copyright">
-  
-  &copy; 2019 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-registered"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Spring&Friends</span>
-    <span class="post-meta-divider">|</span>
+<div class="wordcount">
+  <span class="post-meta-item">
     <span class="post-meta-item-icon">
-      <i class="fa fa-area-chart"></i>
+      <i class="fa fa-chart-line"></i>
     </span>
     <span title="站点总字数">183k</span>
-    <span class="post-meta-divider">|</span>
+  </span>
+  <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
     <span title="站点阅读时长">2:46</span>
+  </span>
 </div>
-
-        
 <div class="busuanzi-count">
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <span class="post-meta-item" id="busuanzi_container_site_uv" style="display: none;">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
       <span class="post-meta-item-icon">
         <i class="fa fa-user"></i>
       </span>
@@ -863,8 +763,7 @@
         <span id="busuanzi_value_site_uv"></span>
       </span>
     </span>
-    <span class="post-meta-divider">|</span>
-    <span class="post-meta-item" id="busuanzi_container_site_pv" style="display: none;">
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
       <span class="post-meta-item-icon">
         <i class="fa fa-eye"></i>
       </span>
@@ -873,74 +772,39 @@
       </span>
     </span>
 </div>
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
+  <div class="powered-by">由 <span class="exturl" data-url="aHR0cHM6Ly9oZXhvLmlv">Hexo</span> & <span class="exturl" data-url="aHR0cHM6Ly90aGVtZS1uZXh0LmpzLm9yZw==">NexT.Gemini</span> 强力驱动
   </div>
 
-  
-  <script size="300" alpha="0.6" zIndex="-1" src="/lib/canvas-ribbon/canvas-ribbon.js"></script>
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/pisces.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-
-
+    </div>
+  </footer>
 
   
-  <script>
-    (function(){
-      var bp = document.createElement('script');
-      var curProtocol = window.location.protocol.split(':')[0];
-      bp.src = (curProtocol === 'https') ? 'https://zz.bdstatic.com/linksubmit/push.js' : 'http://push.zhanzhang.baidu.com/push.js';
-      var s = document.getElementsByTagName("script")[0];
-      s.parentNode.insertBefore(bp, s);
-    })();
-  </script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
 
 
-
-
-  
-<script src="/js/local-search.js"></script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-
-<script>
+        <style>
+            [bg-lazy] {
+                background-image: none !important;
+                background-color: #eee !important;
+            }
+        </style>
+        <script>
             window.imageLazyLoadSetting = {
                 isSPA: false,
+                preloadRatio: 1,
                 processImages: null,
             };
-        </script><script>window.addEventListener("load",function(){var t=/\.(gif|jpg|jpeg|tiff|png)$/i,r=/^data:image\/[a-z]+;base64,/;Array.prototype.slice.call(document.querySelectorAll("img[data-original]")).forEach(function(a){var e=a.parentNode;"A"===e.tagName&&(e.href.match(t)||e.href.match(r))&&(e.href=a.dataset.original)})});</script><script>!function(n){n.imageLazyLoadSetting.processImages=o;var i=n.imageLazyLoadSetting.isSPA,r=Array.prototype.slice.call(document.querySelectorAll("img[data-original]"));function o(){i&&(r=Array.prototype.slice.call(document.querySelectorAll("img[data-original]")));for(var t,e,a=0;a<r.length;a++)t=r[a],e=void 0,0<=(e=t.getBoundingClientRect()).bottom&&0<=e.left&&e.top<=(n.innerHeight||document.documentElement.clientHeight)&&function(){var t,e,n,i,o=r[a];t=o,e=function(){r=r.filter(function(t){return o!==t})},n=new Image,i=t.getAttribute("data-original"),n.onload=function(){t.src=i,e&&e()},n.src=i}()}o(),n.addEventListener("scroll",function(){var t,e;t=o,e=n,clearTimeout(t.tId),t.tId=setTimeout(function(){t.call(e)},500)})}(this);</script></body>
+        </script><script>window.addEventListener("load",function(){var t=/\.(gif|jpg|jpeg|tiff|png)$/i,r=/^data:image\/[a-z\d\-\.\+]+;base64,/;Array.prototype.slice.call(document.querySelectorAll("img[data-original]")).forEach(function(a){var e=a.parentNode;"A"===e.tagName&&(t.test(e.href)||r.test(e.href))&&(e.href=a.dataset.original)})});</script><script>(r=>{r.imageLazyLoadSetting.processImages=t;var a=r.imageLazyLoadSetting.isSPA,o=r.imageLazyLoadSetting.preloadRatio||1,d=i();function i(){var t=Array.prototype.slice.call(document.querySelectorAll("img[data-original]")),e=Array.prototype.slice.call(document.querySelectorAll("[bg-lazy]"));return t.concat(e)}function t(t){(a||t)&&(d=i());for(var e,n=0;n<d.length;n++)0<=(e=(e=d[n]).getBoundingClientRect()).bottom&&0<=e.left&&e.top<=(r.innerHeight*o||document.documentElement.clientHeight*o)&&(()=>{var t,e,a,o,i=d[n];e=function(){d=d.filter(function(t){return i!==t}),r.imageLazyLoadSetting.onImageLoaded&&r.imageLazyLoadSetting.onImageLoaded(i)},(t=i).dataset.loaded||(t.hasAttribute("bg-lazy")?(t.removeAttribute("bg-lazy"),e&&e()):(a=new Image,o=t.getAttribute("data-original"),a.onload=function(){t.src=o,t.removeAttribute("data-original"),t.setAttribute("data-loaded",!0),e&&e()},a.onerror=function(){t.removeAttribute("data-original"),t.setAttribute("data-loaded",!1),t.src=o},t.src!==o&&(a.src=o)))})()}function e(){clearTimeout(t.tId),t.tId=setTimeout(t,500)}t(),document.addEventListener("scroll",e),r.addEventListener("resize",e),r.addEventListener("orientationchange",e)})(this);</script></body>
 </html>
