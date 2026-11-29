@@ -98,9 +98,12 @@ theme: next
 # Deployment
 ## Docs: https://hexo.io/docs/deployment.html
 deploy:
-  type: git 
-  repository: git@github.com:Springzhc/Springzhc.github.io.git
-  branch: master
+  # 注意：这里只用于 panel 的「部署」按钮（hexo deploy），推的是 public/ 构建产物。
+  # 必须指向 gh-pages，绝不能指向 master —— master 是源码分支，被覆盖会毁掉站点源码。
+  # 日常发布源码请走 scripts/publish.sh（提交源码 -> Actions 自动构建 gh-pages）。
+  type: git
+  repository: https://github.com/Springzhc/Springzhc.github.io.git
+  branch: gh-pages
 
 #数字统计
 ## npm install hexo-symbols-count-time --save
